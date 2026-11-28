@@ -1,17 +1,17 @@
 {
  "app": "card-grader",
- "version": "1.56.0",
+ "version": "1.56.1",
  "date": "2026-11-28",
  "minShell": "6.10.0",
  "notes": [
-  "Updates install again: copies from late November had been skipping them by mistake",
-  "Brings every Windows fix since then: safer Show mode saving, big collections keep saving, share pictures, eBay/Shopify listing files, set tracker and wishlist"
+  "Updates are saved in smaller pieces, so bigger updates keep installing by themselves.",
+  "Ready for the Microsoft Store version of GrailCrest."
  ],
  "bundle": {
-  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.0/resources.neu",
-  "size": 21551391,
-  "sha256": "00e74c58bb76170098ffbea887c9cd847c0b270223b48afb428ce64d323efd11"
+  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.1/resources.neu",
+  "size": 21552608,
+  "sha256": "79bb90a42c2efdbeba91133b9bead9b9880b61b8cbb5c3d1955ea4128e3426e9"
  },
  "installer": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/downloads/GrailCrest-Setup.exe",
- "sig": "XOe6CaSH+XMQPFCZWFz2UGAxCQloqSuqc+GiLDHlXaYm1EqlSp7+iAGviF5GsnLxDwZzD/MayrhVUuLXhNt7Ww=="
+ "sig": "gq/u0WBMTq8w4H32RTEyPVZp+gTqIVrBjKEW7qJHt6hZU+foQADqSlVg4qg2uXvJPO4VXrdmM98prPDT9SPN+w=="
 }
