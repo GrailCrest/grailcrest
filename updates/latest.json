@@ -1,17 +1,16 @@
 {
  "app": "card-grader",
- "version": "1.56.1",
+ "version": "1.56.5",
  "date": "2026-11-28",
  "minShell": "6.10.0",
  "notes": [
-  "Updates are saved in smaller pieces, so bigger updates keep installing by themselves.",
-  "Ready for the Microsoft Store version of GrailCrest."
+  "Cloud sync on a new computer brings a big collection over a minute at a time, so no card is left without its pictures. Microsoft Store version ready."
  ],
  "bundle": {
-  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.1/resources.neu",
-  "size": 21552608,
-  "sha256": "79bb90a42c2efdbeba91133b9bead9b9880b61b8cbb5c3d1955ea4128e3426e9"
+  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.5/resources.neu",
+  "size": 21554091,
+  "sha256": "363cab879113355a60c089f13ed6140ce2985458db9b554894e17af9b0655eb8"
  },
  "installer": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/downloads/GrailCrest-Setup.exe",
- "sig": "gq/u0WBMTq8w4H32RTEyPVZp+gTqIVrBjKEW7qJHt6hZU+foQADqSlVg4qg2uXvJPO4VXrdmM98prPDT9SPN+w=="
+ "sig": "cOYvocaZnn0aSmxOWrCQK1WUYX2e9gq8MhRemGUBGAHZn5hOGcRjUpG6UiAv0yxRPS/h5HhMrLju7mMTn/aVug=="
 }
