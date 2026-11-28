@@ -1,16 +1,16 @@
 {
  "app": "card-grader",
- "version": "1.56.5",
+ "version": "1.56.6",
  "date": "2026-11-28",
  "minShell": "6.10.0",
  "notes": [
-  "Cloud sync on a new computer brings a big collection over a minute at a time, so no card is left without its pictures. Microsoft Store version ready."
+  "1.56.6: beta tester keys (a month of Pro), problem reports from the free trial, faster card names"
  ],
  "bundle": {
-  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.5/resources.neu",
-  "size": 21554091,
-  "sha256": "363cab879113355a60c089f13ed6140ce2985458db9b554894e17af9b0655eb8"
+  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.6/resources.neu",
+  "size": 21572916,
+  "sha256": "01a7197fde355aaa80ccdd14396dc63902d413bacfee4c4a2651d1bb2112fc8d"
  },
  "installer": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/downloads/GrailCrest-Setup.exe",
- "sig": "cOYvocaZnn0aSmxOWrCQK1WUYX2e9gq8MhRemGUBGAHZn5hOGcRjUpG6UiAv0yxRPS/h5HhMrLju7mMTn/aVug=="
+ "sig": "vgaaDixj7JuAzszwUiCt2p13qAyVeV18cvSevO9712e/fpJAnwc68FWOwJw7bdW8cCn7XQgcvXanUgCHDSjOow=="
 }
