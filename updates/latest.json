@@ -1,16 +1,16 @@
 {
  "app": "card-grader",
- "version": "1.56.6",
- "date": "2026-11-28",
+ "version": "1.56.7",
+ "date": "2026-11-29",
  "minShell": "6.10.0",
  "notes": [
-  "1.56.6: beta tester keys (a month of Pro), problem reports from the free trial, faster card names"
+  "Free month of Pro for testers who send a report, no key to type"
  ],
  "bundle": {
-  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.6/resources.neu",
-  "size": 21572916,
-  "sha256": "01a7197fde355aaa80ccdd14396dc63902d413bacfee4c4a2651d1bb2112fc8d"
+  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.7/resources.neu",
+  "size": 21585790,
+  "sha256": "17cc2e360bcf74868f998e8aa997325cbeb0e98ebc8cde71c48dd45a2b3e1600"
  },
  "installer": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/downloads/GrailCrest-Setup.exe",
- "sig": "vgaaDixj7JuAzszwUiCt2p13qAyVeV18cvSevO9712e/fpJAnwc68FWOwJw7bdW8cCn7XQgcvXanUgCHDSjOow=="
+ "sig": "8SDy1j0by5s7Cwj5vnGGlGN42weGvhRQ5cYVXK+yRXXHKmMomH7eGvopL0N8LufSPRSOlau0W89sYK4NFIp9RA=="
 }
