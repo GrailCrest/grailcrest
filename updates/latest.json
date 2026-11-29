@@ -1,16 +1,16 @@
 {
  "app": "card-grader",
- "version": "1.56.8",
+ "version": "1.56.9",
  "date": "2026-11-29",
  "minShell": "6.10.0",
  "notes": [
-  "A card saved before its anniversary stamp could be read becomes the right reprint, with its own prices (a 30th Celebration Lugia showed the Aquapolis original's)"
+  "Cards from Base Set to Neo Destiny with the 1st Edition stamp are named and priced as 1st Edition (new scans and cards already saved)"
  ],
  "bundle": {
-  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.8/resources.neu",
-  "size": 21588902,
-  "sha256": "0c631f2ce99ad60191959bb4169ff1181c80f386691404fc8d955324f20276d5"
+  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.9/resources.neu",
+  "size": 21598208,
+  "sha256": "5f8cade45e1d375bf3d57ee6f799ae6ec12605e64f6a0b6f17b19c95e45cb86d"
  },
  "installer": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/downloads/GrailCrest-Setup.exe",
- "sig": "+2tZUuDobcinbWN+qYcKIVy2F13owt6rCJKrgplJO66P/8Mgs3e22zLzdkw81+o3oI31mOQtRN4NfE5q9+LGuw=="
+ "sig": "Vqc76ay02q1zegnzEXtuqOJu6MltiA/IHgEYTkjtuoBbaT+AiGg696nXWRuBT4VEskN63H98a7oX5GhKQhEXgg=="
 }
