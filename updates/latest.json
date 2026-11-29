@@ -1,16 +1,16 @@
 {
  "app": "card-grader",
- "version": "1.56.7",
+ "version": "1.56.8",
  "date": "2026-11-29",
  "minShell": "6.10.0",
  "notes": [
-  "Free month of Pro for testers who send a report, no key to type"
+  "A card saved before its anniversary stamp could be read becomes the right reprint, with its own prices (a 30th Celebration Lugia showed the Aquapolis original's)"
  ],
  "bundle": {
-  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.7/resources.neu",
-  "size": 21585790,
-  "sha256": "17cc2e360bcf74868f998e8aa997325cbeb0e98ebc8cde71c48dd45a2b3e1600"
+  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.8/resources.neu",
+  "size": 21588902,
+  "sha256": "0c631f2ce99ad60191959bb4169ff1181c80f386691404fc8d955324f20276d5"
  },
  "installer": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/downloads/GrailCrest-Setup.exe",
- "sig": "8SDy1j0by5s7Cwj5vnGGlGN42weGvhRQ5cYVXK+yRXXHKmMomH7eGvopL0N8LufSPRSOlau0W89sYK4NFIp9RA=="
+ "sig": "+2tZUuDobcinbWN+qYcKIVy2F13owt6rCJKrgplJO66P/8Mgs3e22zLzdkw81+o3oI31mOQtRN4NfE5q9+LGuw=="
 }
