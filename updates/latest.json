@@ -1,16 +1,16 @@
 {
  "app": "card-grader",
- "version": "1.56.11",
+ "version": "1.56.12",
  "date": "2026-12-01",
  "minShell": "6.10.0",
  "notes": [
-  "Saved cards with no name are recognised again from their saved picture, with prices; the price update no longer undoes a card switched to its reprint"
+  "Card names: a big bold name on a dark band is read now; saved cards the reader wasn't sure of are read again"
  ],
  "bundle": {
-  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.11/resources.neu",
-  "size": 21606964,
-  "sha256": "77ac4539d716a454270392733cb164e543ba4c34546f8f2b3b278a97e3d554ce"
+  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.12/resources.neu",
+  "size": 21607520,
+  "sha256": "35a4ee8bd1eaba97aba796a20e903455f1296a2783310c975fd436cee310e6d0"
  },
  "installer": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/downloads/GrailCrest-Setup.exe",
- "sig": "K8EZMJthomwZHNLAAdvjMqEpmaA97UHLSV/ONGvyDAkbESS9anks0EShSdp+Z1VnvppPucR2XcyGrNQGgISL6A=="
+ "sig": "pxESYj6qBttwqSRUA44FKSkdOryB6zoWp/dq8N3XfF0f7Vf8ZTa4CFUmlBOU51/5ZTdh09sJxNlTv2xSBDAvug=="
 }
