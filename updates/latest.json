@@ -1,16 +1,16 @@
 {
  "app": "card-grader",
- "version": "1.56.12",
+ "version": "1.56.13",
  "date": "2026-12-01",
  "minShell": "6.10.0",
  "notes": [
-  "Card names: a big bold name on a dark band is read now; saved cards the reader wasn't sure of are read again"
+  "Cards you named with grading words or 214-162 style numbers get their prices; trainer names read; Korean cards say there are no prices"
  ],
  "bundle": {
-  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.12/resources.neu",
-  "size": 21607520,
-  "sha256": "35a4ee8bd1eaba97aba796a20e903455f1296a2783310c975fd436cee310e6d0"
+  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.13/resources.neu",
+  "size": 21613815,
+  "sha256": "1e6b5c6f01c669750bdc7021ab2d3f86e9529a23919de20b12518b5b1cc5abb4"
  },
  "installer": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/downloads/GrailCrest-Setup.exe",
- "sig": "pxESYj6qBttwqSRUA44FKSkdOryB6zoWp/dq8N3XfF0f7Vf8ZTa4CFUmlBOU51/5ZTdh09sJxNlTv2xSBDAvug=="
+ "sig": "vFb7XWaDyZ8Lt1+648qLnIFf6kckvyLB6Dt2V+1r+qvAAqTLsALDscSPTGsZcJTAlRlxcFqUwGEewZL/+t7Hdw=="
 }
