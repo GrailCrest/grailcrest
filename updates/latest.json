@@ -1,16 +1,17 @@
 {
  "app": "card-grader",
- "version": "1.56.16",
+ "version": "1.56.17",
  "date": "2026-12-01",
  "minShell": "6.10.0",
  "notes": [
-  "Alternate-art promos like Rayquaza GX 177a/168 get their prices."
+  "A card that asks \"Which card?\" can now be picked right in its Details when it has no saved page.",
+  "Phone photos: a thin bright line where the card's cut edge catches the light is no longer counted as whitening."
  ],
  "bundle": {
-  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.16/resources.neu",
-  "size": 21624224,
-  "sha256": "89a60a8378ecc4d3eac009fbf67b2c07c6fc9faadb107dd3ae77da87ba99b46b"
+  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.17/resources.neu",
+  "size": 21627915,
+  "sha256": "1e674bf12338536ed935c36527623b630532ace5f89e1fbde6c1d46f6c8666c4"
  },
  "installer": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/downloads/GrailCrest-Setup.exe",
- "sig": "qrE8zR8C08/86+bTJJsPEdQUGSJpgjdi0WD5zpzdcZUTjuN3XkKLPQ7mAy3cJHeOVxDMNhHbuKLe2dXwhiFkMw=="
+ "sig": "NsL5QvdXuo9ci+loHPvNKvJ2X6qK68VsW1pw7qQWCPnAL6kG3WyJWNtezfMU41jaNWANH8tbpK9ya0IEEcvWgw=="
 }
