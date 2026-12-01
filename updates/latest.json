@@ -1,16 +1,16 @@
 {
  "app": "card-grader",
- "version": "1.56.15",
+ "version": "1.56.16",
  "date": "2026-12-01",
  "minShell": "6.10.0",
  "notes": [
-  "Cards the app wasn't sure of: pick from the cards they could be. The day's price update waits for cloud sync on a new computer."
+  "Alternate-art promos like Rayquaza GX 177a/168 get their prices."
  ],
  "bundle": {
-  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.15/resources.neu",
-  "size": 21622364,
-  "sha256": "2492984b14a66171b5283daa85e4564d5b453328cbf978e4ccbbb4586c64e5e2"
+  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.16/resources.neu",
+  "size": 21624224,
+  "sha256": "89a60a8378ecc4d3eac009fbf67b2c07c6fc9faadb107dd3ae77da87ba99b46b"
  },
  "installer": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/downloads/GrailCrest-Setup.exe",
- "sig": "qb176YesMf7Z/nSUGZSHDONvO769VQVBRVVGyAGbC23LvNQCaN2Rd+u1pZH5vJLKNNsYeg5yswtfmoPOC3Jdow=="
+ "sig": "qrE8zR8C08/86+bTJJsPEdQUGSJpgjdi0WD5zpzdcZUTjuN3XkKLPQ7mAy3cJHeOVxDMNhHbuKLe2dXwhiFkMw=="
 }
