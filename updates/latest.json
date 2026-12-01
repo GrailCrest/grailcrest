@@ -1,16 +1,16 @@
 {
  "app": "card-grader",
- "version": "1.56.14",
+ "version": "1.56.15",
  "date": "2026-12-01",
  "minShell": "6.10.0",
  "notes": [
-  "Cards that know which card they are but never got a price are priced; names with grading words priced"
+  "Cards the app wasn't sure of: pick from the cards they could be. The day's price update waits for cloud sync on a new computer."
  ],
  "bundle": {
-  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.14/resources.neu",
-  "size": 21615082,
-  "sha256": "df9048b61da213980a04efd8bc98222aaa389b15534cc6dc43be2cbe7c48dfa6"
+  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.15/resources.neu",
+  "size": 21622364,
+  "sha256": "2492984b14a66171b5283daa85e4564d5b453328cbf978e4ccbbb4586c64e5e2"
  },
  "installer": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/downloads/GrailCrest-Setup.exe",
- "sig": "MWEkER5UP7mmhXswn4JCkNFJNJlnHHapM7GDE7bGXuBCTodAjJ0Q1uwMwgvejWEoZt3L3ainHSvR7nQlYVEQUA=="
+ "sig": "qb176YesMf7Z/nSUGZSHDONvO769VQVBRVVGyAGbC23LvNQCaN2Rd+u1pZH5vJLKNNsYeg5yswtfmoPOC3Jdow=="
 }
