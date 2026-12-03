@@ -1,18 +1,17 @@
 {
  "app": "card-grader",
- "version": "1.56.18",
+ "version": "1.56.19",
  "date": "2026-12-03",
  "minShell": "6.10.0",
  "notes": [
-  "Starter pack: 25 more cards on a one-time key ($9.99), shown as cards left to grade",
-  "Free trial: Worth grading? now shows PSA prices on the free cards",
-  "Standard is $99"
+  "A 30th Celebration stamp's ear that reaches into the border is no longer read as marks on the surface",
+  "When marks the scan found hold the grade, the top line says what the scan reads without them"
  ],
  "bundle": {
-  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.18/resources.neu",
-  "size": 21637608,
-  "sha256": "1f7d3b9049db7fac6b9fc1d73bfc4b5e4ba7babbaaa337785a8a033e2b343196"
+  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.19/resources.neu",
+  "size": 21639563,
+  "sha256": "b168eb5a310ccadc23cc40d19d2f53179fceb991726859190539728f68fba723"
  },
  "installer": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/downloads/GrailCrest-Setup.exe",
- "sig": "0xMMGxJeNzl2/eYfCSi9VK/sEiUZL5+J8Pl0EE/v0aIsT1xIQk0be0HzbiZBK7oHJrRQv5meJ83QBgiD6v3FuQ=="
+ "sig": "JQJ9KS555RkUWffoigjfXH2HrJ8fAZziIaGq3GHts1tbEjXKXTOMPobt++NNzPAbjqCkivLQZID3H6wKmukPbw=="
 }
