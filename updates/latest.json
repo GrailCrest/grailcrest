@@ -1,17 +1,16 @@
 {
  "app": "card-grader",
- "version": "1.56.19",
+ "version": "1.56.20",
  "date": "2026-12-03",
  "minShell": "6.10.0",
  "notes": [
-  "A 30th Celebration stamp's ear that reaches into the border is no longer read as marks on the surface",
-  "When marks the scan found hold the grade, the top line says what the scan reads without them"
+  "Scans on a coloured sheet (not the black or white lid): the thin light line at the card's cut edge is no longer read as whitening"
  ],
  "bundle": {
-  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.19/resources.neu",
-  "size": 21639563,
-  "sha256": "b168eb5a310ccadc23cc40d19d2f53179fceb991726859190539728f68fba723"
+  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.20/resources.neu",
+  "size": 21639750,
+  "sha256": "73c0b5c2b3860daf5514bcac9c76c30b41ad23ec92fa89e7367c19707041f459"
  },
  "installer": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/downloads/GrailCrest-Setup.exe",
- "sig": "JQJ9KS555RkUWffoigjfXH2HrJ8fAZziIaGq3GHts1tbEjXKXTOMPobt++NNzPAbjqCkivLQZID3H6wKmukPbw=="
+ "sig": "t7UfTiKmRHDEYUb//QSHGqnDz1WdskDkzve9nKvPTzkDQShPMoTW5n9megPyfEq1+TuaXolwl08YMXfGf8pWdQ=="
 }
