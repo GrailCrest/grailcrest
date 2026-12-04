@@ -1,16 +1,16 @@
 {
  "app": "card-grader",
- "version": "1.56.23",
+ "version": "1.56.24",
  "date": "2026-12-04",
  "minShell": "6.10.0",
  "notes": [
-  "Surface tab: possible scratches and specks inside the picture, found by comparing the scan with the card's official picture (shown, not graded)"
+  "Engine 1.57.4: a dark phone photo of a card's back is called out on the grade"
  ],
  "bundle": {
-  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.23/resources.neu",
-  "size": 21659799,
-  "sha256": "14a26199166740800a91755cbf38dad778eb794888c539c30fa8c9cd2799540e"
+  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.24/resources.neu",
+  "size": 21661522,
+  "sha256": "17994ef38ff007860075b99685564c6bd85454dcc0ed7861db38990b93a2332d"
  },
  "installer": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/downloads/GrailCrest-Setup.exe",
- "sig": "nGjsmiyWDCAQGeViD7G9t8032C5WZ/jVEBFqWgbZuKSFr+YGsHkOGEGjl+6WK6+xxG28b2xDh/x4Bxe5yR2CcA=="
+ "sig": "pd6NeZUNlL77c0+FnCscJ4r+0abF4OhuigEncfCRAxgAQ0pp0fqV+uDdehtqfE7qKxSqbVODrGmaXyE2cJAzlQ=="
 }
