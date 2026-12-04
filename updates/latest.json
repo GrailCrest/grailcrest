@@ -1,16 +1,16 @@
 {
  "app": "card-grader",
- "version": "1.56.21",
+ "version": "1.56.22",
  "date": "2026-12-04",
  "minShell": "6.10.0",
  "notes": [
-  "Trainer cards: the header box and its letters are no longer read as marks in the border"
+  "Circle the damage you see on the card's pictures: in the Surface tab's light check and in Send to GrailCrest"
  ],
  "bundle": {
-  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.21/resources.neu",
-  "size": 21642353,
-  "sha256": "02b65026871038df8e5cc85cbf326ddf7a292faab6226377e3fa70b9227dc1c3"
+  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.22/resources.neu",
+  "size": 21652555,
+  "sha256": "2fea2175a7539c10605c8fc6a2e9680f33a2840131145770bead7be76561e850"
  },
  "installer": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/downloads/GrailCrest-Setup.exe",
- "sig": "KvPym4ciyW/FoykowH9p73D6Kfw3sbMWc70VGusHA6QO0eJzKejkbUsPluSaAgaCkW6Wlm0fKi6ta3AtfkXNvg=="
+ "sig": "M1ivrzPRhSJKH6TCJo1v4iJcW11U489I4RbcuH99HVswgSiOt6h3hXzcY2+CQXVug4MJqtfshU2SIKDXzSKIhA=="
 }
