@@ -1,16 +1,16 @@
 {
  "app": "card-grader",
- "version": "1.56.20",
- "date": "2026-12-03",
+ "version": "1.56.21",
+ "date": "2026-12-04",
  "minShell": "6.10.0",
  "notes": [
-  "Scans on a coloured sheet (not the black or white lid): the thin light line at the card's cut edge is no longer read as whitening"
+  "Trainer cards: the header box and its letters are no longer read as marks in the border"
  ],
  "bundle": {
-  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.20/resources.neu",
-  "size": 21639750,
-  "sha256": "73c0b5c2b3860daf5514bcac9c76c30b41ad23ec92fa89e7367c19707041f459"
+  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.21/resources.neu",
+  "size": 21642353,
+  "sha256": "02b65026871038df8e5cc85cbf326ddf7a292faab6226377e3fa70b9227dc1c3"
  },
  "installer": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/downloads/GrailCrest-Setup.exe",
- "sig": "t7UfTiKmRHDEYUb//QSHGqnDz1WdskDkzve9nKvPTzkDQShPMoTW5n9megPyfEq1+TuaXolwl08YMXfGf8pWdQ=="
+ "sig": "KvPym4ciyW/FoykowH9p73D6Kfw3sbMWc70VGusHA6QO0eJzKejkbUsPluSaAgaCkW6Wlm0fKi6ta3AtfkXNvg=="
 }
