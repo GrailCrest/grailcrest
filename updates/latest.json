@@ -1,16 +1,16 @@
 {
  "app": "card-grader",
- "version": "1.56.24",
+ "version": "1.56.25",
  "date": "2026-12-04",
  "minShell": "6.10.0",
  "notes": [
-  "Engine 1.57.4: a dark phone photo of a card's back is called out on the grade"
+  "Smaller damage circles that can sit side by side"
  ],
  "bundle": {
-  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.24/resources.neu",
-  "size": 21661522,
-  "sha256": "17994ef38ff007860075b99685564c6bd85454dcc0ed7861db38990b93a2332d"
+  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.25/resources.neu",
+  "size": 21662934,
+  "sha256": "226ea78944dbf141638ac22f8fafecddacb533dacaa6f95451642b26b38d1aac"
  },
  "installer": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/downloads/GrailCrest-Setup.exe",
- "sig": "pd6NeZUNlL77c0+FnCscJ4r+0abF4OhuigEncfCRAxgAQ0pp0fqV+uDdehtqfE7qKxSqbVODrGmaXyE2cJAzlQ=="
+ "sig": "vGaKBk5RBXakWaJVE3O2KtscfBT7AFFiNBcj+TfBrhZMuMPrwPSv7boGa1yc0JYDN7BAYLnkq+NajQcvs22u7w=="
 }
