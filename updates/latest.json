@@ -1,16 +1,16 @@
 {
  "app": "card-grader",
- "version": "1.56.22",
+ "version": "1.56.23",
  "date": "2026-12-04",
  "minShell": "6.10.0",
  "notes": [
-  "Circle the damage you see on the card's pictures: in the Surface tab's light check and in Send to GrailCrest"
+  "Surface tab: possible scratches and specks inside the picture, found by comparing the scan with the card's official picture (shown, not graded)"
  ],
  "bundle": {
-  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.22/resources.neu",
-  "size": 21652555,
-  "sha256": "2fea2175a7539c10605c8fc6a2e9680f33a2840131145770bead7be76561e850"
+  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.23/resources.neu",
+  "size": 21659799,
+  "sha256": "14a26199166740800a91755cbf38dad778eb794888c539c30fa8c9cd2799540e"
  },
  "installer": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/downloads/GrailCrest-Setup.exe",
- "sig": "M1ivrzPRhSJKH6TCJo1v4iJcW11U489I4RbcuH99HVswgSiOt6h3hXzcY2+CQXVug4MJqtfshU2SIKDXzSKIhA=="
+ "sig": "nGjsmiyWDCAQGeViD7G9t8032C5WZ/jVEBFqWgbZuKSFr+YGsHkOGEGjl+6WK6+xxG28b2xDh/x4Bxe5yR2CcA=="
 }
