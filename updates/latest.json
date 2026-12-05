@@ -1,16 +1,16 @@
 {
  "app": "card-grader",
- "version": "1.56.26",
+ "version": "1.56.27",
  "date": "2026-12-04",
  "minShell": "6.10.0",
  "notes": [
-  "1.56.26: finds small dings along the edges of silver and dark-bordered cards scanned on black"
+  "1.56.27: engine 1.57.6 (phone photo outline fix; scans unchanged)"
  ],
  "bundle": {
-  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.26/resources.neu",
-  "size": 21664555,
-  "sha256": "eb0b270568279f6efcc01b01c9a3467e3bc58f66d8fcac3d0b32fcca59040af2"
+  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.27/resources.neu",
+  "size": 21666426,
+  "sha256": "26842ab2ed2d8b4b9796790e6c873f5bc29ba061ad5498b64c76daa573907a34"
  },
  "installer": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/downloads/GrailCrest-Setup.exe",
- "sig": "jASqQ4xRYW5quStbTAMBXuvLQ16K3Jjs6iOIgHnGe4LLothezqAaEn8fCOayT6NP9994LGM2aCtBfKuUBmiM0w=="
+ "sig": "I8KxOnixh0KWq9fNsrkfoAC4Ly9xtQt2wqoECg741WxIRP4EPNUuYkpvuPD0MUlVl+n/u6WHintbaLoTm95I5g=="
 }
