@@ -1,16 +1,16 @@
 {
  "app": "card-grader",
- "version": "1.56.29",
+ "version": "1.56.30",
  "date": "2026-12-05",
  "minShell": "6.10.0",
  "notes": [
-  "1.56.29: engine 1.57.8 (phone photos: dark backs held; scans unchanged)"
+  "1.56.30: engine 1.57.9 (phone photos; scans unchanged)"
  ],
  "bundle": {
-  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.29/resources.neu",
-  "size": 21670232,
-  "sha256": "885b0706c887cfb61343c067121a417fe0ae5d276b3bf1feefe07ebbfeef9bbf"
+  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.30/resources.neu",
+  "size": 21672356,
+  "sha256": "7b9a757e067c7785c911b5615b5bb1818793e28efc204fe330593bce1362110d"
  },
  "installer": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/downloads/GrailCrest-Setup.exe",
- "sig": "2hIat5qvIPpHkrvfQklvcu0dVSjQpxEo/ndJtisXH4/Q+n5q762u5OP97G9joYXEkgvCZbseaueMU6GpFapelw=="
+ "sig": "7W3UzhAQ51B6Y7lsLu4KxJwGV/Xuz72imNBPVt1Y149UGGsJs0s1zgi3peehHDOqUIZpRZ7AEt/NPwji/Vkfkg=="
 }
