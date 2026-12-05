@@ -1,16 +1,16 @@
 {
  "app": "card-grader",
- "version": "1.56.30",
+ "version": "1.56.31",
  "date": "2026-12-05",
  "minShell": "6.10.0",
  "notes": [
-  "1.56.30: engine 1.57.9 (phone photos; scans unchanged)"
+  "1.56.31: up to 300 damage circles a card"
  ],
  "bundle": {
-  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.30/resources.neu",
-  "size": 21672356,
-  "sha256": "7b9a757e067c7785c911b5615b5bb1818793e28efc204fe330593bce1362110d"
+  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.31/resources.neu",
+  "size": 21672357,
+  "sha256": "c4dc5545ede2e6e83a0f746b63d2153a48779e2cbb63023f9fcb8ff5d64a6769"
  },
  "installer": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/downloads/GrailCrest-Setup.exe",
- "sig": "7W3UzhAQ51B6Y7lsLu4KxJwGV/Xuz72imNBPVt1Y149UGGsJs0s1zgi3peehHDOqUIZpRZ7AEt/NPwji/Vkfkg=="
+ "sig": "ViksMi4OHyLwSMnbFLobhrq6Zv4O9ZY4qrJTcM67IK2VMC8Zmb/0SHOpyCBJ1y97irlJjRolVra01IFG97QjNA=="
 }
