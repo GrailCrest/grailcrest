@@ -1,16 +1,16 @@
 {
  "app": "card-grader",
- "version": "1.56.27",
+ "version": "1.56.28",
  "date": "2026-12-04",
  "minShell": "6.10.0",
  "notes": [
-  "1.56.27: engine 1.57.6 (phone photo outline fix; scans unchanged)"
+  "1.56.28: Trainer cards' centering and foil borders read correctly on scans"
  ],
  "bundle": {
-  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.27/resources.neu",
-  "size": 21666426,
-  "sha256": "26842ab2ed2d8b4b9796790e6c873f5bc29ba061ad5498b64c76daa573907a34"
+  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.28/resources.neu",
+  "size": 21669354,
+  "sha256": "fce6079998cc5e25186deac66fdb867a0441b185bd7c29c477c23c0979661bc0"
  },
  "installer": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/downloads/GrailCrest-Setup.exe",
- "sig": "I8KxOnixh0KWq9fNsrkfoAC4Ly9xtQt2wqoECg741WxIRP4EPNUuYkpvuPD0MUlVl+n/u6WHintbaLoTm95I5g=="
+ "sig": "6SovVc9xA6NZ/pGAPMtu8ilSwlsDivX9xaTel+4RO9ML4VI77iPdtDeaOa45qiNNEZ8dJJLp9XcI5VlhdsCKkA=="
 }
