@@ -1,16 +1,16 @@
 {
  "app": "card-grader",
- "version": "1.56.32",
+ "version": "1.56.33",
  "date": "2026-12-08",
  "minShell": "6.10.0",
  "notes": [
-  "Problem reports: the email is for an answer (the testers' free month has ended)"
+  "My collection now holds only the cards you add; every card stays under Graded cards"
  ],
  "bundle": {
-  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.32/resources.neu",
-  "size": 21690159,
-  "sha256": "c3b2c538a3c291d5b0d99baf438b93e923fb902c793ecc335b73e5aa4c5d23c3"
+  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.33/resources.neu",
+  "size": 21701136,
+  "sha256": "4352f1f280b30265c68acd12487eda823c92b87b794001b37a5cf7ec9930c0ed"
  },
  "installer": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/downloads/GrailCrest-Setup.exe",
- "sig": "xke1CXNE2ygumgV/LWpVge+0/L/7YBLBF3P7KBZzJf+cceHLhBg2ql56HPKYka5Ismg+9/E+chUJzdUWQKNzVA=="
+ "sig": "PqC5Lxw8FPOZQbRvQMS/nA/XJCKKkcq6Auy1mGuvAEARmyFaTXUzQdFVd9nYWqZyxrdnaeN7bum1956jAhP6SA=="
 }
