@@ -1,16 +1,16 @@
 {
  "app": "card-grader",
- "version": "1.56.36",
+ "version": "1.56.37",
  "date": "2026-12-10",
  "minShell": "6.10.0",
  "notes": [
-  "1.56.36: Discord link in About; gold burst when a card comes out a 10"
+  "1.56.37: My collection's pictures as a wall of little GrailCrest slabs"
  ],
  "bundle": {
-  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.36/resources.neu",
-  "size": 21744214,
-  "sha256": "d5d5327a2f301d5de0f01952e400b1f51989605aaa45b883651048db11448082"
+  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.37/resources.neu",
+  "size": 21760287,
+  "sha256": "dc0e30e4bfdeeb6494207dd174059eb9cd0e67361f0d2e2349d36b3a4ad282a3"
  },
  "installer": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/downloads/GrailCrest-Setup.exe",
- "sig": "swUPnx8p7cMQqeLmK3EffCWu8D121m/eNT/tWcEC5OGLPST9cbGQRwBEq9z3Qa6hfDuGj2pSsPuDUJYf0XN3jA=="
+ "sig": "jZEyrz0UV61/0V9PRLXSuvS6TgeS6V3aqwQ5y9xpUrFeIEeSo5PhVcEZbXH/ba24oofqGPaSHlhkgOtd1BCs9Q=="
 }
