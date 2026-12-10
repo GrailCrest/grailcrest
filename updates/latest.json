@@ -1,16 +1,16 @@
 {
  "app": "card-grader",
- "version": "1.56.35",
+ "version": "1.56.36",
  "date": "2026-12-10",
  "minShell": "6.10.0",
  "notes": [
-  "1.56.35: click the card to turn it over, it leans toward the mouse; My collection's pictures as a display case"
+  "1.56.36: Discord link in About; gold burst when a card comes out a 10"
  ],
  "bundle": {
-  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.35/resources.neu",
-  "size": 21728676,
-  "sha256": "707e44eb3c07fcccf9641ce86faeb8994f3c312a42a7609a77a0f7fcd861b9d0"
+  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.36/resources.neu",
+  "size": 21744214,
+  "sha256": "d5d5327a2f301d5de0f01952e400b1f51989605aaa45b883651048db11448082"
  },
  "installer": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/downloads/GrailCrest-Setup.exe",
- "sig": "gkktK8cf83QaskWcjiidLVxshHJlSilf3IH6Q2QzHubSWvJI1av7sNvJ2e0I07gAiDSi0S23H4ncn6aDK8x3Dg=="
+ "sig": "swUPnx8p7cMQqeLmK3EffCWu8D121m/eNT/tWcEC5OGLPST9cbGQRwBEq9z3Qa6hfDuGj2pSsPuDUJYf0XN3jA=="
 }
