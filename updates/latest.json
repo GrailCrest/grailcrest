@@ -1,16 +1,16 @@
 {
  "app": "card-grader",
- "version": "1.56.37",
+ "version": "1.56.38",
  "date": "2026-12-10",
  "minShell": "6.10.0",
  "notes": [
-  "1.56.37: My collection's pictures as a wall of little GrailCrest slabs"
+  "e-Reader cards: centering measured the way PSA does (left/bottom, top/right)"
  ],
  "bundle": {
-  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.37/resources.neu",
-  "size": 21760287,
-  "sha256": "dc0e30e4bfdeeb6494207dd174059eb9cd0e67361f0d2e2349d36b3a4ad282a3"
+  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.38/resources.neu",
+  "size": 21764343,
+  "sha256": "6197b9631f9a092bf97d5468cf6dbc2d3ce2483e15db3b217c1c32692c40b530"
  },
  "installer": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/downloads/GrailCrest-Setup.exe",
- "sig": "jZEyrz0UV61/0V9PRLXSuvS6TgeS6V3aqwQ5y9xpUrFeIEeSo5PhVcEZbXH/ba24oofqGPaSHlhkgOtd1BCs9Q=="
+ "sig": "46LrlvglPwZc5EWTWg9afCBbyrEv3s4jk3SI2MMcLX91WbV5FWsAeHQ5r+fhVKkQX80e4DKoodRmgjjIT/C9Aw=="
 }
