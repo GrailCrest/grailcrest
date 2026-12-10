@@ -1,16 +1,16 @@
 {
  "app": "card-grader",
- "version": "1.56.34",
+ "version": "1.56.35",
  "date": "2026-12-10",
  "minShell": "6.10.0",
  "notes": [
-  "1.56.34: the card on its own stage beside its grades (light and shine from its border)"
+  "1.56.35: click the card to turn it over, it leans toward the mouse; My collection's pictures as a display case"
  ],
  "bundle": {
-  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.34/resources.neu",
-  "size": 21718948,
-  "sha256": "16df643a44326be20047bc59a536663c17017d0a84b165c99772bb1284f44616"
+  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.35/resources.neu",
+  "size": 21728676,
+  "sha256": "707e44eb3c07fcccf9641ce86faeb8994f3c312a42a7609a77a0f7fcd861b9d0"
  },
  "installer": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/downloads/GrailCrest-Setup.exe",
- "sig": "7He/chd+azdlvf0RC1ljlbVS1CsBe2REBMyS/NwvglT5VCetVTkaP9UADp4Wx2Fk3Kk9DxVijNCvW2rhNxxgFA=="
+ "sig": "gkktK8cf83QaskWcjiidLVxshHJlSilf3IH6Q2QzHubSWvJI1av7sNvJ2e0I07gAiDSi0S23H4ncn6aDK8x3Dg=="
 }
