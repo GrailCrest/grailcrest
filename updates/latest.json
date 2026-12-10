@@ -1,16 +1,16 @@
 {
  "app": "card-grader",
- "version": "1.56.33",
- "date": "2026-12-08",
+ "version": "1.56.34",
+ "date": "2026-12-10",
  "minShell": "6.10.0",
  "notes": [
-  "My collection now holds only the cards you add; every card stays under Graded cards"
+  "1.56.34: the card on its own stage beside its grades (light and shine from its border)"
  ],
  "bundle": {
-  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.33/resources.neu",
-  "size": 21701136,
-  "sha256": "4352f1f280b30265c68acd12487eda823c92b87b794001b37a5cf7ec9930c0ed"
+  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.34/resources.neu",
+  "size": 21718948,
+  "sha256": "16df643a44326be20047bc59a536663c17017d0a84b165c99772bb1284f44616"
  },
  "installer": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/downloads/GrailCrest-Setup.exe",
- "sig": "PqC5Lxw8FPOZQbRvQMS/nA/XJCKKkcq6Auy1mGuvAEARmyFaTXUzQdFVd9nYWqZyxrdnaeN7bum1956jAhP6SA=="
+ "sig": "7He/chd+azdlvf0RC1ljlbVS1CsBe2REBMyS/NwvglT5VCetVTkaP9UADp4Wx2Fk3Kk9DxVijNCvW2rhNxxgFA=="
 }
