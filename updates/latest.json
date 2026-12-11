@@ -1,16 +1,16 @@
 {
  "app": "card-grader",
- "version": "1.56.39",
+ "version": "1.56.40",
  "date": "2026-12-10",
  "minShell": "6.10.0",
  "notes": [
-  "1.56.39: the premium look on the computer: Showcase, the GrailCrest slab from a card's page (and by itself for a fresh 9 or 10), membership card, greeting, month picture, binder pages, Grail tags, gold links and brand headings"
+  "1.56.40: Share my collection, the slab's back QR opens the card's report, wishlist price-drop alerts"
  ],
  "bundle": {
-  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.39/resources.neu",
-  "size": 22033985,
-  "sha256": "37de3d1ddd4e6527577516cbddf926221b57bbf3608f71bfd6aafd3e7ec2bf86"
+  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.40/resources.neu",
+  "size": 22099748,
+  "sha256": "4c2236717bb96b29a9d4e8d097392a0f0f36b2ed11738dee659d4c83d22644b8"
  },
  "installer": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/downloads/GrailCrest-Setup.exe",
- "sig": "JAESUXEkLpiv3CwH58oG+mB1vtghqjSiBQVi+3OmAmmUKShyiIsQPVdf0v4u2w+JE9IkEsqbZa15TysMfbyWig=="
+ "sig": "6l6CPjis/Ru7+k+RYVeAAA1wxVmfiVeTVtsnfhWNBIuVd3lS9xq9RfSv4xyfAM86r8XPL8+8CXVgRagwkveDsg=="
 }
