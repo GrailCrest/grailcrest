@@ -1,16 +1,16 @@
 {
  "app": "card-grader",
- "version": "1.56.40",
+ "version": "1.56.41",
  "date": "2026-12-10",
  "minShell": "6.10.0",
  "notes": [
-  "1.56.40: Share my collection, the slab's back QR opens the card's report, wishlist price-drop alerts"
+  "Pictures / Binder / List at the top of My collection"
  ],
  "bundle": {
-  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.40/resources.neu",
-  "size": 22099748,
-  "sha256": "4c2236717bb96b29a9d4e8d097392a0f0f36b2ed11738dee659d4c83d22644b8"
+  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.41/resources.neu",
+  "size": 22191215,
+  "sha256": "41c12d2bed964a53eb7bc8581baad9646ec09be7a0bd2ff8fc7758cb0658e266"
  },
  "installer": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/downloads/GrailCrest-Setup.exe",
- "sig": "6l6CPjis/Ru7+k+RYVeAAA1wxVmfiVeTVtsnfhWNBIuVd3lS9xq9RfSv4xyfAM86r8XPL8+8CXVgRagwkveDsg=="
+ "sig": "NmiuhcaBIX7AgfehzEkkTqjc9YGgo+yVnfNBXPnzloZ8X2FKUZG6gtwC/y2d/WcUXzBW5RBRpbd55yJbWELb0g=="
 }
