@@ -1,16 +1,16 @@
 {
  "app": "card-grader",
- "version": "1.56.43",
+ "version": "1.56.44",
  "date": "2026-12-11",
  "minShell": "6.10.0",
  "notes": [
-  "Showcase on the computer uses each card's sharp saved picture; the slab no longer offers 'Move with my phone' on a computer"
+  "Premium buttons: gold main buttons, raised faces, switches and drop-downs to match"
  ],
  "bundle": {
-  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.43/resources.neu",
-  "size": 22317399,
-  "sha256": "13456af7a5d412590d3714f33b2ed1e5e1f237b39154f6e695a52b3ae3b015b8"
+  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.44/resources.neu",
+  "size": 22343674,
+  "sha256": "5296e0cfa2d8f8b4e8b9cb847e7ffc9c9fc1344868e30d3a5eb6712760dda801"
  },
  "installer": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/downloads/GrailCrest-Setup.exe",
- "sig": "ovaHNcZsCVyZEiu++bLyzFfryyOALvIUVsw3AhGHrrGF4jn3RJiIFhprZKbDW+Y67BJP84zNTE6AdeeNyvj8GQ=="
+ "sig": "+BzuOsYBEw+WX9cu6Lx7AOpa65Y0GGCcPaqfLUsIKhlfgcGkkQLUg5FBmX16DdRtU9ib+6BUswKMJEq+9Qaetg=="
 }
