@@ -1,16 +1,16 @@
 {
  "app": "card-grader",
- "version": "1.56.45",
+ "version": "1.56.46",
  "date": "2026-12-11",
  "minShell": "6.10.0",
  "notes": [
-  "Cleaner screens: a Back button on a card's page, Share and Save menus, folded card details, tidier History and My collection; brand-new dark-bordered cards no longer read edge or corner wear from the border's sparkle"
+  "Cinematic look: a lit grading bench, scanner beds, the card under the scanner while it grades; Showcase picker; shared card picks; automatic scanner scale; keyboard shortcuts; Undo for Delete"
  ],
  "bundle": {
-  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.45/resources.neu",
-  "size": 22365409,
-  "sha256": "a6d0d1fa302bb7687405d6c3a422927780cdb3410e2fec885eab481a68e23c51"
+  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.46/resources.neu",
+  "size": 22414723,
+  "sha256": "295dca6fb252c35fb51388fed820292eb79a83213856a67bddbb2d4995969d3e"
  },
  "installer": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/downloads/GrailCrest-Setup.exe",
- "sig": "2JTX/eEi7/KmzMbdmWT93tgFINKMs5Nv2z9uYPjOVWKPLftrXYnvd6q+ScJASEudNxtrGceEM4a2yUvlPFUfEQ=="
+ "sig": "pXShkJBZZRY0MtmG3dFZE9447xXa/MJVga0mYjTX82HXrgC6GWkv3zYISmbnGei+1O34jnqYeYJOD+GYGjfLBg=="
 }
