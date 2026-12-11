@@ -1,16 +1,16 @@
 {
  "app": "card-grader",
- "version": "1.56.41",
- "date": "2026-12-10",
+ "version": "1.56.42",
+ "date": "2026-12-11",
  "minShell": "6.10.0",
  "notes": [
-  "Pictures / Binder / List at the top of My collection"
+  "1.56.42: Settings in tabs, Your best on Grade a card, gold Pro card, shorter explanations, the slab reveal and count-up now on in the installed app, edge row wording, price text updated"
  ],
  "bundle": {
-  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.41/resources.neu",
-  "size": 22191215,
-  "sha256": "41c12d2bed964a53eb7bc8581baad9646ec09be7a0bd2ff8fc7758cb0658e266"
+  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.42/resources.neu",
+  "size": 22316797,
+  "sha256": "3b617abf0a7730f30ad45735a75e0ade50c88ef7d97dccaf9a7ca6f05933c3bb"
  },
  "installer": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/downloads/GrailCrest-Setup.exe",
- "sig": "NmiuhcaBIX7AgfehzEkkTqjc9YGgo+yVnfNBXPnzloZ8X2FKUZG6gtwC/y2d/WcUXzBW5RBRpbd55yJbWELb0g=="
+ "sig": "ZprfZgLSbgQ8JRgHJqdnRVCal3iOPi28QXEwSlnxZMgxumd3A40sbdIWY+C6MgYuqCDQlJs/tmxyWe5iocE9mw=="
 }
