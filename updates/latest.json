@@ -1,16 +1,16 @@
 {
  "app": "card-grader",
- "version": "1.56.42",
+ "version": "1.56.43",
  "date": "2026-12-11",
  "minShell": "6.10.0",
  "notes": [
-  "1.56.42: Settings in tabs, Your best on Grade a card, gold Pro card, shorter explanations, the slab reveal and count-up now on in the installed app, edge row wording, price text updated"
+  "Showcase on the computer uses each card's sharp saved picture; the slab no longer offers 'Move with my phone' on a computer"
  ],
  "bundle": {
-  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.42/resources.neu",
-  "size": 22316797,
-  "sha256": "3b617abf0a7730f30ad45735a75e0ade50c88ef7d97dccaf9a7ca6f05933c3bb"
+  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.43/resources.neu",
+  "size": 22317399,
+  "sha256": "13456af7a5d412590d3714f33b2ed1e5e1f237b39154f6e695a52b3ae3b015b8"
  },
  "installer": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/downloads/GrailCrest-Setup.exe",
- "sig": "ZprfZgLSbgQ8JRgHJqdnRVCal3iOPi28QXEwSlnxZMgxumd3A40sbdIWY+C6MgYuqCDQlJs/tmxyWe5iocE9mw=="
+ "sig": "ovaHNcZsCVyZEiu++bLyzFfryyOALvIUVsw3AhGHrrGF4jn3RJiIFhprZKbDW+Y67BJP84zNTE6AdeeNyvj8GQ=="
 }
