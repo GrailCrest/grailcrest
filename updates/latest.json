@@ -1,16 +1,16 @@
 {
  "app": "card-grader",
- "version": "1.56.46",
+ "version": "1.56.47",
  "date": "2026-12-11",
  "minShell": "6.10.0",
  "notes": [
-  "Cinematic look: a lit grading bench, scanner beds, the card under the scanner while it grades; Showcase picker; shared card picks; automatic scanner scale; keyboard shortcuts; Undo for Delete"
+  "Reports wait and send themselves when the internet is weak; prices of cards already checked stay available offline"
  ],
  "bundle": {
-  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.46/resources.neu",
-  "size": 22414723,
-  "sha256": "295dca6fb252c35fb51388fed820292eb79a83213856a67bddbb2d4995969d3e"
+  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.47/resources.neu",
+  "size": 22419156,
+  "sha256": "1f19024a114c02ececb21c2081c946155188116fba2f89972ba027e5bf96ef40"
  },
  "installer": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/downloads/GrailCrest-Setup.exe",
- "sig": "pXShkJBZZRY0MtmG3dFZE9447xXa/MJVga0mYjTX82HXrgC6GWkv3zYISmbnGei+1O34jnqYeYJOD+GYGjfLBg=="
+ "sig": "xBNOwqxjrWPvu+D0/Wj9UlmCpnkK3RXDGrwg0RCase8T8g3N2tijZrpJLhznDiKuggh6c4mI0duN1usdYVjUcQ=="
 }
