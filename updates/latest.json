@@ -1,16 +1,16 @@
 {
  "app": "card-grader",
- "version": "1.56.47",
+ "version": "1.56.48",
  "date": "2026-12-11",
  "minShell": "6.10.0",
  "notes": [
-  "Reports wait and send themselves when the internet is weak; prices of cards already checked stay available offline"
+  "Show mode: a customer screen for a TV or monitor at the table"
  ],
  "bundle": {
-  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.47/resources.neu",
-  "size": 22419156,
-  "sha256": "1f19024a114c02ececb21c2081c946155188116fba2f89972ba027e5bf96ef40"
+  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.48/resources.neu",
+  "size": 22443084,
+  "sha256": "14c4e99efaa0bca4f4d5a21b7e936a33205e966e3860206032a31ac9c75e7f8c"
  },
  "installer": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/downloads/GrailCrest-Setup.exe",
- "sig": "xBNOwqxjrWPvu+D0/Wj9UlmCpnkK3RXDGrwg0RCase8T8g3N2tijZrpJLhznDiKuggh6c4mI0duN1usdYVjUcQ=="
+ "sig": "jzPTEyHYX1RcH4Kpn72tM6pn/fl6e1a4s1bZtYO7xNN5/7HAqpYMQ44R4tXMYWIaZmtSD126Rw5wKKppvAhILw=="
 }
