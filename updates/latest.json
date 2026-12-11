@@ -1,16 +1,16 @@
 {
  "app": "card-grader",
- "version": "1.56.44",
+ "version": "1.56.45",
  "date": "2026-12-11",
  "minShell": "6.10.0",
  "notes": [
-  "Premium buttons: gold main buttons, raised faces, switches and drop-downs to match"
+  "Cleaner screens: a Back button on a card's page, Share and Save menus, folded card details, tidier History and My collection; brand-new dark-bordered cards no longer read edge or corner wear from the border's sparkle"
  ],
  "bundle": {
-  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.44/resources.neu",
-  "size": 22343674,
-  "sha256": "5296e0cfa2d8f8b4e8b9cb847e7ffc9c9fc1344868e30d3a5eb6712760dda801"
+  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.45/resources.neu",
+  "size": 22365409,
+  "sha256": "a6d0d1fa302bb7687405d6c3a422927780cdb3410e2fec885eab481a68e23c51"
  },
  "installer": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/downloads/GrailCrest-Setup.exe",
- "sig": "+BzuOsYBEw+WX9cu6Lx7AOpa65Y0GGCcPaqfLUsIKhlfgcGkkQLUg5FBmX16DdRtU9ib+6BUswKMJEq+9Qaetg=="
+ "sig": "2JTX/eEi7/KmzMbdmWT93tgFINKMs5Nv2z9uYPjOVWKPLftrXYnvd6q+ScJASEudNxtrGceEM4a2yUvlPFUfEQ=="
 }
