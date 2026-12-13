@@ -1,16 +1,16 @@
 {
  "app": "card-grader",
- "version": "1.56.52",
- "date": "2026-12-12",
+ "version": "1.56.53",
+ "date": "2026-12-13",
  "minShell": "6.10.0",
  "notes": [
-  "Grading you can watch: the checks tick off under the card and its results go in beside them; each tab's score in a ring; a 10 lands in brighter gold; a card shown in its slab at 9 that turns 10 after the light check opens again as a 10"
+  "Show mode: the customer's email is dark with each card's GrailCrest slab turning; the report kept shows the slab spinning beside the card floating"
  ],
  "bundle": {
-  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.52/resources.neu",
-  "size": 22490655,
-  "sha256": "8629337febaf49c7881cdb2e7d1a9783460e932ebfc8b39683b4d0571b003134"
+  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.53/resources.neu",
+  "size": 22503288,
+  "sha256": "3d9b550a7e222baa0bcfa56c36b4f8af67a7e7c8dbc24a010da98fd4f7cfe6c1"
  },
  "installer": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/downloads/GrailCrest-Setup.exe",
- "sig": "caZdhEbm4Ow15BpcE6ykpepPx1QbLrGMnYIOwtagR19I32FtRvI6YHZSciMxUmuEYlyL6wOCFYMRogx71OGqTA=="
+ "sig": "VoaWMM2sF027AWexXC7yHwzv19wrSWi9HrZwzhE/6WPeLUrZyZS+hPgvHwdSMfRGTOTHKvxh38Ea9Yzysq5H2A=="
 }
