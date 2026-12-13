@@ -1,16 +1,16 @@
 {
  "app": "card-grader",
- "version": "1.56.57",
+ "version": "1.56.58",
  "date": "2026-12-13",
  "minShell": "6.10.0",
  "notes": [
-  "1.56.57: engine 1.59.0 (photos: three photos agree, narrowing border not counted); card names on shiny full arts"
+  "1.56.58: Worn by eye counts in the grade; engine 1.59.1 (photo outlines on dark borders)"
  ],
  "bundle": {
-  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.57/resources.neu",
-  "size": 23374386,
-  "sha256": "902ae73403ffd6bcd8f923a467631297c422ac9c6f87b6fb41e908642c047338"
+  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.58/resources.neu",
+  "size": 23376048,
+  "sha256": "c7f211c8443fc763a4663106a6894eb77cc1ee4bacbf6bd3950d3532a82a2acb"
  },
  "installer": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/downloads/GrailCrest-Setup.exe",
- "sig": "fxwZkF4eSGt5j5jMZEZI+pZ1d0XGH+ru9p9Yc8Qr2DC44MeNJSNlG6GQye67TVCbMIdF2gsSiCUV9r5zV+wvaw=="
+ "sig": "i3hRlwRPC8RZIhtxElkdcr1QNaXFTMSV7v488ZC6+Acsu89do3Md2JaWhFA/P1C6oNbHJdP9k4ShTqSG1ztI2A=="
 }
