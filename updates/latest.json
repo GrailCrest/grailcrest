@@ -1,16 +1,16 @@
 {
  "app": "card-grader",
- "version": "1.56.51",
+ "version": "1.56.52",
  "date": "2026-12-12",
  "minShell": "6.10.0",
  "notes": [
-  "Engine 1.58.9"
+  "Grading you can watch: the checks tick off under the card and its results go in beside them; each tab's score in a ring; a 10 lands in brighter gold; a card shown in its slab at 9 that turns 10 after the light check opens again as a 10"
  ],
  "bundle": {
-  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.51/resources.neu",
-  "size": 22481411,
-  "sha256": "9d1237b38dcf86838f28189f66679c70e080f41cd5d2ba4b234af9ad9d1d5c88"
+  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.52/resources.neu",
+  "size": 22490655,
+  "sha256": "8629337febaf49c7881cdb2e7d1a9783460e932ebfc8b39683b4d0571b003134"
  },
  "installer": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/downloads/GrailCrest-Setup.exe",
- "sig": "UEtPOCvLI+fjdjZtWJz80vn7iYRhsds/hOlIPI/LnLqtSXq0YFwSMmI0QRGDz7bHZGzjA8MzNAG15Z67i3UUtw=="
+ "sig": "caZdhEbm4Ow15BpcE6ykpepPx1QbLrGMnYIOwtagR19I32FtRvI6YHZSciMxUmuEYlyL6wOCFYMRogx71OGqTA=="
 }
