@@ -1,16 +1,16 @@
 {
  "app": "card-grader",
- "version": "1.56.56",
+ "version": "1.56.57",
  "date": "2026-12-13",
  "minShell": "6.10.0",
  "notes": [
-  "Showcase and the grading demo fill the whole screen: no title bar or taskbar; the pointer hides when still"
+  "1.56.57: engine 1.59.0 (photos: three photos agree, narrowing border not counted); card names on shiny full arts"
  ],
  "bundle": {
-  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.56/resources.neu",
-  "size": 23369155,
-  "sha256": "744e4f4cf4a084271f024137c4577f8a567d90efe1f746bc3374c0a35764348d"
+  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.57/resources.neu",
+  "size": 23374386,
+  "sha256": "902ae73403ffd6bcd8f923a467631297c422ac9c6f87b6fb41e908642c047338"
  },
  "installer": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/downloads/GrailCrest-Setup.exe",
- "sig": "IGFsHjjqljAdvINhojTNlii4VSqqangzkRpArdaJlgoFIS8kUfkmxQ3EZowRBwK91Jms0oCUmH0KCb0fACr2OQ=="
+ "sig": "fxwZkF4eSGt5j5jMZEZI+pZ1d0XGH+ru9p9Yc8Qr2DC44MeNJSNlG6GQye67TVCbMIdF2gsSiCUV9r5zV+wvaw=="
 }
