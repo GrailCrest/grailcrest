@@ -1,16 +1,16 @@
 {
  "app": "card-grader",
- "version": "1.56.54",
+ "version": "1.56.55",
  "date": "2026-12-13",
  "minShell": "6.10.0",
  "notes": [
-  "1.56.54: Showcase buttons out in the open; Show mode email pictures fixed on the server; 5-letter name rule"
+  "1.56.55: founders' grading demo (Lugia, on a loop) in Show mode and beside Showcase"
  ],
  "bundle": {
-  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.54/resources.neu",
-  "size": 22530792,
-  "sha256": "0124acd50dc98eae44ee2acf06ae52c4efd1f4ff2a23cca1bfd4a7123e45ee0e"
+  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.55/resources.neu",
+  "size": 23367558,
+  "sha256": "1176a780364d60a7de7e846a453ea8d64cd84187338f2e72634adaeb544441f8"
  },
  "installer": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/downloads/GrailCrest-Setup.exe",
- "sig": "ovPVxXoCa1JB1o81BnduPGa+hpGIpfYwylUmHKP4pYHkuC/8/LXEnOmqdGJBrOYqD5L2y/dzESgUEJrJfq6GCw=="
+ "sig": "eAFelmuG8M+YQCaelzNQ9oqOUZCWKH5dR/lFhsHJ/4txabfqX863cnGi2PzVVinFfrRJzrGtR7paH5+00unqiA=="
 }
