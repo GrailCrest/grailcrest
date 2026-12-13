@@ -1,16 +1,16 @@
 {
  "app": "card-grader",
- "version": "1.56.49",
- "date": "2026-12-11",
+ "version": "1.56.50",
+ "date": "2026-12-12",
  "minShell": "6.10.0",
  "notes": [
-  "1.56.49: engine 1.58.8 (photo borders on textured mats; no change for scans)"
+  "Switched-off friend keys come off"
  ],
  "bundle": {
-  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.49/resources.neu",
-  "size": 22446566,
-  "sha256": "adf454c43bfa5691c4bdd22d28b26152925af02001187100c6d974988a0736cc"
+  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.50/resources.neu",
+  "size": 22479188,
+  "sha256": "1de4132d3238588d4d67c5215d6df5a9ff4589e46585a4c43b5a7ef92b8d2f77"
  },
  "installer": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/downloads/GrailCrest-Setup.exe",
- "sig": "IAGvolP4IS8415eGUZShLFAMkhNuXPP8BwyLehVVHKnCpZThAAb4NLXqDSLKkwJBT1s13sc+EAqA8vivXggh3A=="
+ "sig": "CJq49+CHL8adkXuJ+8Xn0lmckFP/hM2cDCRLifYwYOpu96B1oU76v3GqGu8gytfz2KOJSbr/EH+vKMn3/CT4Rg=="
 }
