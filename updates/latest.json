@@ -1,16 +1,16 @@
 {
  "app": "card-grader",
- "version": "1.56.53",
+ "version": "1.56.54",
  "date": "2026-12-13",
  "minShell": "6.10.0",
  "notes": [
-  "Show mode: the customer's email is dark with each card's GrailCrest slab turning; the report kept shows the slab spinning beside the card floating"
+  "1.56.54: Showcase buttons out in the open; Show mode email pictures fixed on the server; 5-letter name rule"
  ],
  "bundle": {
-  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.53/resources.neu",
-  "size": 22503288,
-  "sha256": "3d9b550a7e222baa0bcfa56c36b4f8af67a7e7c8dbc24a010da98fd4f7cfe6c1"
+  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.54/resources.neu",
+  "size": 22530792,
+  "sha256": "0124acd50dc98eae44ee2acf06ae52c4efd1f4ff2a23cca1bfd4a7123e45ee0e"
  },
  "installer": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/downloads/GrailCrest-Setup.exe",
- "sig": "VoaWMM2sF027AWexXC7yHwzv19wrSWi9HrZwzhE/6WPeLUrZyZS+hPgvHwdSMfRGTOTHKvxh38Ea9Yzysq5H2A=="
+ "sig": "ovPVxXoCa1JB1o81BnduPGa+hpGIpfYwylUmHKP4pYHkuC/8/LXEnOmqdGJBrOYqD5L2y/dzESgUEJrJfq6GCw=="
 }
