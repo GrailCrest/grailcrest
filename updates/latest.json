@@ -1,16 +1,16 @@
 {
  "app": "card-grader",
- "version": "1.56.58",
+ "version": "1.56.59",
  "date": "2026-12-13",
  "minShell": "6.10.0",
  "notes": [
-  "1.56.58: Worn by eye counts in the grade; engine 1.59.1 (photo outlines on dark borders)"
+  "Windows 1.56.59 (engine 1.59.2): the TAG estimate says Gem Mint 10 when the surface is checked clean"
  ],
  "bundle": {
-  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.58/resources.neu",
-  "size": 23376048,
-  "sha256": "c7f211c8443fc763a4663106a6894eb77cc1ee4bacbf6bd3950d3532a82a2acb"
+  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.59/resources.neu",
+  "size": 23376645,
+  "sha256": "58255f73c937aca577b27ceb4f6ad4daea8017dec5e71341d2000aa95b13ddb2"
  },
  "installer": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/downloads/GrailCrest-Setup.exe",
- "sig": "i3hRlwRPC8RZIhtxElkdcr1QNaXFTMSV7v488ZC6+Acsu89do3Md2JaWhFA/P1C6oNbHJdP9k4ShTqSG1ztI2A=="
+ "sig": "wbSmOxYz5NhJCysY8C9mxMb2mNN9m5RhIu6mA6EIud+28h/6n0Qolvzy/s9r+GoYZvAzZ7gVG+vlCn8oiAaXWw=="
 }
