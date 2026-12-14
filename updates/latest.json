@@ -1,16 +1,16 @@
 {
  "app": "card-grader",
- "version": "1.56.59",
+ "version": "1.56.60",
  "date": "2026-12-13",
  "minShell": "6.10.0",
  "notes": [
-  "Windows 1.56.59 (engine 1.59.2): the TAG estimate says Gem Mint 10 when the surface is checked clean"
+  "1.56.60: LEGEND halves: the side that joins the other half has no border, so left/right centering isn't measured or counted; top/bottom counts (engine 1.59.3)"
  ],
  "bundle": {
-  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.59/resources.neu",
-  "size": 23376645,
-  "sha256": "58255f73c937aca577b27ceb4f6ad4daea8017dec5e71341d2000aa95b13ddb2"
+  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.60/resources.neu",
+  "size": 23378670,
+  "sha256": "0e55e5e7de0c06c199f0b37820edd5d850dc704edb3853f67106d313357ba4c3"
  },
  "installer": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/downloads/GrailCrest-Setup.exe",
- "sig": "wbSmOxYz5NhJCysY8C9mxMb2mNN9m5RhIu6mA6EIud+28h/6n0Qolvzy/s9r+GoYZvAzZ7gVG+vlCn8oiAaXWw=="
+ "sig": "dicCJUibWEPkE2aSMMRU2GoQkUk419s1oWS1/JPNH4w4weOp9AGPHupKBA2eNEwLe9lWa20EcK/5r9JmbhfOsA=="
 }
