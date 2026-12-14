@@ -1,16 +1,16 @@
 {
  "app": "card-grader",
- "version": "1.56.61",
+ "version": "1.56.62",
  "date": "2026-12-14",
  "minShell": "6.10.0",
  "notes": [
-  "Scan frame: cards inside GrailCrest's printed scan frame are found and measured on the white lid or under a black cover; Scan front/back can scan only the frame's corner of the glass"
+  "Scanning: with an all-in-one printer and a scanner on one computer, GrailCrest scans with the scanner, not the printer"
  ],
  "bundle": {
-  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.61/resources.neu",
-  "size": 23385192,
-  "sha256": "78c65642a03e524693b6adc212be5476c9553ce21fac8a35b47387944e5b7314"
+  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.62/resources.neu",
+  "size": 23388173,
+  "sha256": "2d26aa9b8252336c401f969bffd14621745d7901fc5c7c66a29a7f155ad789d9"
  },
  "installer": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/downloads/GrailCrest-Setup.exe",
- "sig": "aFUy/zDkBrLRUBp5XLaAx7t8f3tzMot/qDGT3XSpm1PLLkSoigXmytmaEs4F6K1mz1a8kM1AOq52kqOA9uGr6g=="
+ "sig": "pkeN7nAeQ1opdg7ObvlRBXGIxPx9fauJ92fMaEHWNYq3Os6apyLv6fAA129ODFGVZRMPOE1yNo9VN19OVuhoiA=="
 }
