@@ -1,16 +1,16 @@
 {
  "app": "card-grader",
- "version": "1.56.63",
+ "version": "1.56.64",
  "date": "2026-12-14",
  "minShell": "6.10.0",
  "notes": [
-  "Scanning: GrailCrest no longer goes to another scanner's driver (an Epson all-in-one) when the chosen scanner has its own; Scan frame asks the scanner for no page size and says if the whole glass came back"
+  "Scan frame scans the frame's end of the glass across its whole width, so the frame works in either corner along that edge; clearer advice when no card is found in a frame scan"
  ],
  "bundle": {
-  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.63/resources.neu",
-  "size": 23390119,
-  "sha256": "65dd85740809444fa8d49923c6cc667dae8aae8a108f8d74f7cda369563304e4"
+  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.64/resources.neu",
+  "size": 23390314,
+  "sha256": "9dd914f806fb089373dcb8c0bc8282c19549cb5962a13325132bc390e283c08c"
  },
  "installer": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/downloads/GrailCrest-Setup.exe",
- "sig": "5HHGQP1lTSMppJzLnmzKnHEwnMvFhRH/e1CBCCVwjHNitqPuPkCmvWmHiqTFhRurXQjf+UvCZkicQxgpzR+Y/Q=="
+ "sig": "4N/RwPpRRQ3yZO8Nom/BmoWZOM4OxhIFBK3gFPCZk+hPo+7PN5NPNWHy/ZdLOGOV16iceGcc0Dpftf2uwCyAeg=="
 }
