@@ -1,16 +1,16 @@
 {
  "app": "card-grader",
- "version": "1.56.65",
+ "version": "1.56.66",
  "date": "2026-12-14",
  "minShell": "6.10.0",
  "notes": [
-  "Scan frame is for the founders' copies only"
+  "Scan frame: the scanning box says to leave the lid open with the black cover"
  ],
  "bundle": {
-  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.65/resources.neu",
-  "size": 23390495,
-  "sha256": "7e5bbde63cc4681b596bedf9c17e556b2accde383aa0a4fb0c90bff9d15c3b30"
+  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.66/resources.neu",
+  "size": 23390617,
+  "sha256": "0c5cb63a1abbfd522dc3ace77cd64d846a600576831b581720af92183870a166"
  },
  "installer": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/downloads/GrailCrest-Setup.exe",
- "sig": "jvh63YN0HvqZvfrzov5k461ClTJVUMzCtRWglejo8kdhZE8GbQlrTi5m6FTO4SPykzXXMlSIFRlmV1mCClLiLg=="
+ "sig": "Y/CFyYpzCfr7svvca/vWhLGGRTmRyh60AAFLpXL1vSYYmtzR/Ko5ekw1Ed0ixawAN14D5UOKBxgxOZNa18l5Qg=="
 }
