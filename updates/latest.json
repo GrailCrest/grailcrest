@@ -1,16 +1,16 @@
 {
  "app": "card-grader",
- "version": "1.56.68",
+ "version": "1.56.69",
  "date": "2026-12-14",
  "minShell": "6.10.0",
  "notes": [
-  "Scans can be stopped; a frame scan that gets no picture tries the whole glass; the scanner's steps go with a report"
+  "A Scan frame scan asks Windows Scan first, then the scanner's own driver"
  ],
  "bundle": {
-  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.68/resources.neu",
-  "size": 23405163,
-  "sha256": "593243769c179ff1f86ec1f0101401e2fe688c56139b781f4ba1c913c67ffd97"
+  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.69/resources.neu",
+  "size": 23405671,
+  "sha256": "a5d014540bab7683c464d0c73f584126213512cd0efd7c18ff061a7501cf6ec3"
  },
  "installer": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/downloads/GrailCrest-Setup.exe",
- "sig": "Z5RXuLiAOmIBQ6pnYeZ+5RfKy626bLV8DPu7Kv/ZyTn8f0wMjGhfWSE27xhYRQUFlW/LEPhSKIMW96COGX8etg=="
+ "sig": "qenCntndl5jfBonimu236tZHD9ET7mSCIrjENg/MsvxrNYj8Ww/In1Jdwzec77+S48dsx/jT+zLi27myhYp0jg=="
 }
