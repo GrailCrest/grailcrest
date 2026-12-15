@@ -1,16 +1,16 @@
 {
  "app": "card-grader",
- "version": "1.56.66",
+ "version": "1.56.67",
  "date": "2026-12-14",
  "minShell": "6.10.0",
  "notes": [
-  "Scan frame: the scanning box says to leave the lid open with the black cover"
+  "A scan where no card was found can be sent to GrailCrest from its box; Choose another file works there again"
  ],
  "bundle": {
-  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.66/resources.neu",
-  "size": 23390617,
-  "sha256": "0c5cb63a1abbfd522dc3ace77cd64d846a600576831b581720af92183870a166"
+  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.67/resources.neu",
+  "size": 23392074,
+  "sha256": "f8229b8833faf1dbcad51c9e9fc9758da8fe20deafe6e362a5e3a69326425b45"
  },
  "installer": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/downloads/GrailCrest-Setup.exe",
- "sig": "Y/CFyYpzCfr7svvca/vWhLGGRTmRyh60AAFLpXL1vSYYmtzR/Ko5ekw1Ed0ixawAN14D5UOKBxgxOZNa18l5Qg=="
+ "sig": "yuUzRkMNkMySJkVke18WYjskrHQ9aQqJpbfkx/q256ky+x8T9kc0NLqHXxiwwDZm08wYhSzpAsDNixtG3im/Hw=="
 }
