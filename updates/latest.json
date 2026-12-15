@@ -1,16 +1,16 @@
 {
  "app": "card-grader",
- "version": "1.56.64",
+ "version": "1.56.65",
  "date": "2026-12-14",
  "minShell": "6.10.0",
  "notes": [
-  "Scan frame scans the frame's end of the glass across its whole width, so the frame works in either corner along that edge; clearer advice when no card is found in a frame scan"
+  "Scan frame is for the founders' copies only"
  ],
  "bundle": {
-  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.64/resources.neu",
-  "size": 23390314,
-  "sha256": "9dd914f806fb089373dcb8c0bc8282c19549cb5962a13325132bc390e283c08c"
+  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.65/resources.neu",
+  "size": 23390495,
+  "sha256": "7e5bbde63cc4681b596bedf9c17e556b2accde383aa0a4fb0c90bff9d15c3b30"
  },
  "installer": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/downloads/GrailCrest-Setup.exe",
- "sig": "4N/RwPpRRQ3yZO8Nom/BmoWZOM4OxhIFBK3gFPCZk+hPo+7PN5NPNWHy/ZdLOGOV16iceGcc0Dpftf2uwCyAeg=="
+ "sig": "jvh63YN0HvqZvfrzov5k461ClTJVUMzCtRWglejo8kdhZE8GbQlrTi5m6FTO4SPykzXXMlSIFRlmV1mCClLiLg=="
 }
