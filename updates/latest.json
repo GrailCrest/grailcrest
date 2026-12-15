@@ -1,16 +1,16 @@
 {
  "app": "card-grader",
- "version": "1.56.67",
+ "version": "1.56.68",
  "date": "2026-12-14",
  "minShell": "6.10.0",
  "notes": [
-  "A scan where no card was found can be sent to GrailCrest from its box; Choose another file works there again"
+  "Scans can be stopped; a frame scan that gets no picture tries the whole glass; the scanner's steps go with a report"
  ],
  "bundle": {
-  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.67/resources.neu",
-  "size": 23392074,
-  "sha256": "f8229b8833faf1dbcad51c9e9fc9758da8fe20deafe6e362a5e3a69326425b45"
+  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.68/resources.neu",
+  "size": 23405163,
+  "sha256": "593243769c179ff1f86ec1f0101401e2fe688c56139b781f4ba1c913c67ffd97"
  },
  "installer": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/downloads/GrailCrest-Setup.exe",
- "sig": "yuUzRkMNkMySJkVke18WYjskrHQ9aQqJpbfkx/q256ky+x8T9kc0NLqHXxiwwDZm08wYhSzpAsDNixtG3im/Hw=="
+ "sig": "Z5RXuLiAOmIBQ6pnYeZ+5RfKy626bLV8DPu7Kv/ZyTn8f0wMjGhfWSE27xhYRQUFlW/LEPhSKIMW96COGX8etg=="
 }
