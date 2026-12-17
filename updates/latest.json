@@ -1,17 +1,17 @@
 {
  "app": "card-grader",
- "version": "1.56.70",
+ "version": "1.56.71",
  "date": "2026-12-17",
  "minShell": "6.10.0",
  "notes": [
-  "Four turns (founders, beside Scan frame): scan each side up to four times, turning the card a quarter turn between scans. The Surface lab shows the brightest of the four scans and each scan, so scratches show whichever way they run, and each corner and edge counts what at least two of the scans show.",
-  "A card scanned upside down is now looked over for marks inside the picture too."
+  "Four turns is now part of Scan frame: with Scan frame ticked, each side can be scanned up to four times, the frame turned a quarter turn between scans (no separate tick box).",
+  "A card scanned in turns keeps all its scans: opened again later, here or on another computer, the Surface lab still has Brightest of 4 and Scan 1-4."
  ],
  "bundle": {
-  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.70/resources.neu",
-  "size": 29692492,
-  "sha256": "2d24ca98e1f601341f5681aea5469205ce19d778d836000991e251b7f3037582"
+  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.71/resources.neu",
+  "size": 29693725,
+  "sha256": "ee1f6d5840da84066f9ea5bb2bcdd53347d1fa6612d6bdcde66320fea46feca8"
  },
  "installer": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/downloads/GrailCrest-Setup.exe",
- "sig": "yJ8mHlwfTM9zxSJR0gYkMBDfY6/dZiMuECrME60gsZsIKMmCoLp4fnKuSAC8oYyqREkctK+wuZovnqOyl6CUpw=="
+ "sig": "0vKWJmXMj67A0Gb7II5R8jhh8RflWJ9QKJ41nmkSMisaW0b0VMu11eQokHSz+G/WhASEbSwbJhJ5MJXs+aY6Ag=="
 }
