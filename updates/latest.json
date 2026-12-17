@@ -1,16 +1,17 @@
 {
  "app": "card-grader",
- "version": "1.56.69",
- "date": "2026-12-14",
+ "version": "1.56.70",
+ "date": "2026-12-17",
  "minShell": "6.10.0",
  "notes": [
-  "A Scan frame scan asks Windows Scan first, then the scanner's own driver"
+  "Four turns (founders, beside Scan frame): scan each side up to four times, turning the card a quarter turn between scans. The Surface lab shows the brightest of the four scans and each scan, so scratches show whichever way they run, and each corner and edge counts what at least two of the scans show.",
+  "A card scanned upside down is now looked over for marks inside the picture too."
  ],
  "bundle": {
-  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.69/resources.neu",
-  "size": 23405671,
-  "sha256": "a5d014540bab7683c464d0c73f584126213512cd0efd7c18ff061a7501cf6ec3"
+  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.70/resources.neu",
+  "size": 29692492,
+  "sha256": "2d24ca98e1f601341f5681aea5469205ce19d778d836000991e251b7f3037582"
  },
  "installer": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/downloads/GrailCrest-Setup.exe",
- "sig": "qenCntndl5jfBonimu236tZHD9ET7mSCIrjENg/MsvxrNYj8Ww/In1Jdwzec77+S48dsx/jT+zLi27myhYp0jg=="
+ "sig": "yJ8mHlwfTM9zxSJR0gYkMBDfY6/dZiMuECrME60gsZsIKMmCoLp4fnKuSAC8oYyqREkctK+wuZovnqOyl6CUpw=="
 }
