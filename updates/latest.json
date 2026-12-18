@@ -1,16 +1,16 @@
 {
  "app": "card-grader",
- "version": "1.56.74",
+ "version": "1.56.75",
  "date": "2026-12-18",
  "minShell": "6.10.0",
  "notes": [
-  "Help > About GrailCrest; Microsoft Store purchases in Settings for founder copies"
+  "Microsoft Store purchases: says why when the Store can't be reached; details in problem reports"
  ],
  "bundle": {
-  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.74/resources.neu",
-  "size": 29726194,
-  "sha256": "e7633895508bae3797921ace9caa2d03275b6e3aaf3a269d72247a2038677504"
+  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.75/resources.neu",
+  "size": 29728072,
+  "sha256": "e8841448122b28f98c81ff70a06cbd233ae28ccba949342b038350ae141c7b4a"
  },
  "installer": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/downloads/GrailCrest-Setup.exe",
- "sig": "yFXWjcRGxcHs56C8yUQ4XoPFfzybUtI58Taz/B3tAFGsCEZzQueon1JImpD8gRcnmQ5Q+4hfgWQOpEZDuEOGnw=="
+ "sig": "/X5VvBqSMM/dXprArWeUiywow+bfTTmtRC60x9RlRlc1h43aYzhX3wxeFZo0iVmra1Y5cpLXKznzXos9vSQGBA=="
 }
