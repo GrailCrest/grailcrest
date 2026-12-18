@@ -1,16 +1,16 @@
 {
  "app": "card-grader",
- "version": "1.56.72",
- "date": "2026-12-17",
+ "version": "1.56.73",
+ "date": "2026-12-18",
  "minShell": "6.10.0",
  "notes": [
-  "Microsoft Store copy: plans bought in the Microsoft Store (needs the new Store package); no grading change"
+  "Settings > License: Microsoft Store purchases (plans, Restore purchases) in the Store copy, also with a key on"
  ],
  "bundle": {
-  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.72/resources.neu",
-  "size": 29712207,
-  "sha256": "198e49fb2df07127c72f16587b5cf85fc16609b7370192b91531e1a0074d4064"
+  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.73/resources.neu",
+  "size": 29723407,
+  "sha256": "a6f6d73e09f9114df80a1473e097ffd0084b31e6b59d51d8562709b81b93fae7"
  },
  "installer": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/downloads/GrailCrest-Setup.exe",
- "sig": "SVvM22YJLvf7/kqva/dmvW3kzfw4y8z62xnpe2KB/Mp1yydVCS3cLVCjrEzj2C+AmpMGAGRUS5xizOfWJOb9nQ=="
+ "sig": "nBRVYCnd0ZdYv5QcGpTT8FnOoj4o4Bf3zEhQZavfrtW6nMIh9gDzTX/xX+p6cSDdByMTlsgAT1Zs9U+XjBgHUg=="
 }
