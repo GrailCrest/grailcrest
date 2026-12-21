@@ -1,16 +1,16 @@
 {
  "app": "card-grader",
- "version": "1.56.76",
- "date": "2026-12-18",
+ "version": "1.56.77",
+ "date": "2026-12-21",
  "minShell": "6.10.0",
  "notes": [
-  "Microsoft Store plans open on the Store copy (subscription details read correctly); a clearer Settings gear"
+  "Centering on scans: striped and foil-banded borders (White Flare / Black Bolt) measured at the frame, not a stripe; a line on the copyright text moved to the frame"
  ],
  "bundle": {
-  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.76/resources.neu",
-  "size": 29729889,
-  "sha256": "3b0d54872b8a68933910168b8178beec24e13e5f2071486ccc6f79cd3f107c6a"
+  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.77/resources.neu",
+  "size": 30100402,
+  "sha256": "ddc7463f5d765d27a8b73b8e8dfbcd29d67751da158146bb9e5600592cb29eb9"
  },
  "installer": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/downloads/GrailCrest-Setup.exe",
- "sig": "JwFqBkesWXvtyVKFC5RAO28s006fnVaEghFDBVcEbFaEH9pxPd4ljW0LjyT78V96Kz30NSR9nIWjxJiPGy2OuA=="
+ "sig": "7DFdf/uJTlutOoYp5h/jMhzgMzjVHFvMqLaBoWhRl3AtJiRE3zJyNk1qVO1AD6mCl4i0DBn7uGo80h5uV/k12g=="
 }
