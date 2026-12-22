@@ -1,16 +1,16 @@
 {
  "app": "card-grader",
- "version": "1.56.77",
+ "version": "1.56.78",
  "date": "2026-12-21",
  "minShell": "6.10.0",
  "notes": [
-  "Centering on scans: striped and foil-banded borders (White Flare / Black Bolt) measured at the frame, not a stripe; a line on the copyright text moved to the frame"
+  "1.56.78: scan centering on the 30th Celebration special arts: the frame lines the centering check is sure of, the official picture lined up right (left/right were 3-8 points off), a card off the scanner glass told, borders on the ex box not counted"
  ],
  "bundle": {
-  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.77/resources.neu",
-  "size": 30100402,
-  "sha256": "ddc7463f5d765d27a8b73b8e8dfbcd29d67751da158146bb9e5600592cb29eb9"
+  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.78/resources.neu",
+  "size": 30113515,
+  "sha256": "86aed91f677cebb7fac304aaf25db7d427e4aaeeb15407d02ac34a36060fd07c"
  },
  "installer": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/downloads/GrailCrest-Setup.exe",
- "sig": "7DFdf/uJTlutOoYp5h/jMhzgMzjVHFvMqLaBoWhRl3AtJiRE3zJyNk1qVO1AD6mCl4i0DBn7uGo80h5uV/k12g=="
+ "sig": "t6YztAAyPmCNABf0eEmnxPlXgs0gJTueP1inVh8oao8qEsU89eATrrJwdLKObzDEDjiuSXBz+nvoNnGh4bgmFQ=="
 }
