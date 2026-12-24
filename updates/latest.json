@@ -1,16 +1,16 @@
 {
  "app": "card-grader",
- "version": "1.56.81",
+ "version": "1.56.82",
  "date": "2026-12-24",
  "minShell": "6.10.0",
  "notes": [
-  "1.56.81: a card graded on the phone with a white nick on an edge reads a white nick, held at a 9 (the phone's grading rule; scans grade as before)"
+  "1.56.82: a 9 with a white nick names the nick in its headline (cards graded on the phone); scans grade as before"
  ],
  "bundle": {
-  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.81/resources.neu",
-  "size": 29814072,
-  "sha256": "ff571fd0785e9d7a4ea18f47cc0024f4db706ce510ea31282e1050c785b7fd19"
+  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.82/resources.neu",
+  "size": 29815780,
+  "sha256": "117aefd287e5c871eb4c027386b9d6fe8ff2a82a9ed1d6eafb597b14c815163f"
  },
  "installer": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/downloads/GrailCrest-Setup.exe",
- "sig": "Sc5r4rAQEBA035ZjSABNkmJHyOQ3hg6Ul0rlWHTUFKouC4NAIKJ+pykfW9Wq0g6Ww7aKF9pklAmmlFGpKnUjEw=="
+ "sig": "Q0MkcPRvS7CdDaZehB84iTI54ES09pDBPCVRCSML8N855d5cse0gksX2QiLO/EMcWOIjaRcEXvRdfiMwmK43pA=="
 }
