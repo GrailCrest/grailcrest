@@ -1,16 +1,16 @@
 {
  "app": "card-grader",
- "version": "1.56.78",
- "date": "2026-12-21",
+ "version": "1.56.79",
+ "date": "2026-12-23",
  "minShell": "6.10.0",
  "notes": [
-  "1.56.78: scan centering on the 30th Celebration special arts: the frame lines the centering check is sure of, the official picture lined up right (left/right were 3-8 points off), a card off the scanner glass told, borders on the ex box not counted"
+  "1.56.79: Price check offers a card's Poke Ball and Master Ball patterns under Version, each with its own price (Prismatic Evolutions, Black Bolt, White Flare); a 9 held by centering says which direction and its measure instead of small flaws in more than one place; a print line's headline no longer cut short; smaller download"
  ],
  "bundle": {
-  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.78/resources.neu",
-  "size": 30113515,
-  "sha256": "86aed91f677cebb7fac304aaf25db7d427e4aaeeb15407d02ac34a36060fd07c"
+  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.79/resources.neu",
+  "size": 29810227,
+  "sha256": "f81c3f03703aa9f4d5b26a8c2848bddf935732d5e7ac3b0bfa4b4d00949030cb"
  },
  "installer": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/downloads/GrailCrest-Setup.exe",
- "sig": "t6YztAAyPmCNABf0eEmnxPlXgs0gJTueP1inVh8oao8qEsU89eATrrJwdLKObzDEDjiuSXBz+nvoNnGh4bgmFQ=="
+ "sig": "hIDx0rI7tp20L+dLhn4a9n//B4uxG4jL4+fCoW0aw6mADniCjr+Soj1DIPbxihO9P6XQnSeDfq0PIXujagrDTQ=="
 }
