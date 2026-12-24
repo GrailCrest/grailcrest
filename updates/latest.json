@@ -1,16 +1,16 @@
 {
  "app": "card-grader",
- "version": "1.56.79",
- "date": "2026-12-23",
+ "version": "1.56.80",
+ "date": "2026-12-24",
  "minShell": "6.10.0",
  "notes": [
-  "1.56.79: Price check offers a card's Poke Ball and Master Ball patterns under Version, each with its own price (Prismatic Evolutions, Black Bolt, White Flare); a 9 held by centering says which direction and its measure instead of small flaws in more than one place; a print line's headline no longer cut short; smaller download"
+  "1.56.80: answering the surface check clean can no longer lower a 9 to an 8 (when the rules say 9, the chances of a 10 count with the 9's)"
  ],
  "bundle": {
-  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.79/resources.neu",
-  "size": 29810227,
-  "sha256": "f81c3f03703aa9f4d5b26a8c2848bddf935732d5e7ac3b0bfa4b4d00949030cb"
+  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.80/resources.neu",
+  "size": 29811598,
+  "sha256": "e497300a40198d9e1c7b4fd50d28ab84402acce62bac96fc0e329523db48e10d"
  },
  "installer": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/downloads/GrailCrest-Setup.exe",
- "sig": "hIDx0rI7tp20L+dLhn4a9n//B4uxG4jL4+fCoW0aw6mADniCjr+Soj1DIPbxihO9P6XQnSeDfq0PIXujagrDTQ=="
+ "sig": "3/nCTdz1hq8WIZqtMcJI1j/lzQ9j/jqEF8GaAIKkKfPI0pLo9hQenUlPPORQKrRI1x/2sJVCdXbHCEUtTp0VZQ=="
 }
