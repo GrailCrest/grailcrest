@@ -1,16 +1,16 @@
 {
  "app": "card-grader",
- "version": "1.56.80",
+ "version": "1.56.81",
  "date": "2026-12-24",
  "minShell": "6.10.0",
  "notes": [
-  "1.56.80: answering the surface check clean can no longer lower a 9 to an 8 (when the rules say 9, the chances of a 10 count with the 9's)"
+  "1.56.81: a card graded on the phone with a white nick on an edge reads a white nick, held at a 9 (the phone's grading rule; scans grade as before)"
  ],
  "bundle": {
-  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.80/resources.neu",
-  "size": 29811598,
-  "sha256": "e497300a40198d9e1c7b4fd50d28ab84402acce62bac96fc0e329523db48e10d"
+  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.81/resources.neu",
+  "size": 29814072,
+  "sha256": "ff571fd0785e9d7a4ea18f47cc0024f4db706ce510ea31282e1050c785b7fd19"
  },
  "installer": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/downloads/GrailCrest-Setup.exe",
- "sig": "3/nCTdz1hq8WIZqtMcJI1j/lzQ9j/jqEF8GaAIKkKfPI0pLo9hQenUlPPORQKrRI1x/2sJVCdXbHCEUtTp0VZQ=="
+ "sig": "Sc5r4rAQEBA035ZjSABNkmJHyOQ3hg6Ul0rlWHTUFKouC4NAIKJ+pykfW9Wq0g6Ww7aKF9pklAmmlFGpKnUjEw=="
 }
