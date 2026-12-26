@@ -1,16 +1,16 @@
 {
  "app": "card-grader",
- "version": "1.56.84",
- "date": "2026-12-25",
+ "version": "1.56.85",
+ "date": "2026-12-26",
  "minShell": "6.10.0",
  "notes": [
-  "1.56.84: engine 1.61.16 (a card graded on the phone with a white nick shows no 10 after its surface check; scans grade as before)"
+  "1.56.85: engine 1.61.17 (phone-graded cards: a border reading that comes up short isn't counted; scans grade as before)"
  ],
  "bundle": {
-  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.84/resources.neu",
-  "size": 29819149,
-  "sha256": "0bc8fd4645980a4c34c7b9f8e4a8fda579333dabdf0e0af3f37f005d48bf2168"
+  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.85/resources.neu",
+  "size": 29821742,
+  "sha256": "adf2d00b1dc6a09135386b6acc382c28832ac42d6ef53fcc710d42c245bf151d"
  },
  "installer": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/downloads/GrailCrest-Setup.exe",
- "sig": "KRBben0wqDJ0YwzRBuAKnH7H7SFwmj3f022vqXlxmSZ0+oH5YEg82HzX3PCcIl8i1Rc9Lq5+SbhbMR1SeXyc+A=="
+ "sig": "KL4hPPCMxLpZmwNnNy5EQ3XwUkbID3tXJIzLoKX0l8bQojzIh061UEpNyzWp4D2Eio6kbVgJsHxH6VTlDOjFzA=="
 }
