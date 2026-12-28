@@ -1,16 +1,16 @@
 {
  "app": "card-grader",
- "version": "1.56.86",
+ "version": "1.56.87",
  "date": "2026-12-27",
  "minShell": "6.10.0",
  "notes": [
-  "1.56.86: e-Reader cards (30th Classic Collection Lugia, Aquapolis, Skyridge, Expedition) keep thick-with-thick, thin-with-thin centering when measured against the official picture"
+  "1.56.87: a corner or edge you marked worn says so, not '0 mark, 0.00 mm'"
  ],
  "bundle": {
-  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.86/resources.neu",
-  "size": 29826092,
-  "sha256": "e93a0f2fa74b85d89028be1e25e9f2dfdd649835c6a5b11b07959f425cf686a3"
+  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.87/resources.neu",
+  "size": 29826579,
+  "sha256": "e807968efbf25e5ab65162157b3607f7488e077a2c9851290c52e76aea1a538c"
  },
  "installer": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/downloads/GrailCrest-Setup.exe",
- "sig": "Lhl+WfR/4x7KLnGGaomycCQYmwZSBhL+IE48UOncn102ip9RNfiHMNiLDqxohzKjSYCXjnQy8xuSYDd8zjpkEA=="
+ "sig": "QOLGvJJTC6CMty3pE3idSRb8nzIkGhFEiuDWnQB/AN7AzCBB4IDF57tYvxarGq8Rhw91j8c9i/umvexx33yBiw=="
 }
