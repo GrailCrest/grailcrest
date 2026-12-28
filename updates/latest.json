@@ -1,16 +1,16 @@
 {
  "app": "card-grader",
- "version": "1.56.90",
+ "version": "1.56.91",
  "date": "2026-12-28",
  "minShell": "6.10.0",
  "notes": [
-  "1.56.90: on PSA's 55/45 line in the headline of phone-graded cards; 'Original or reprint?' when a scan can't be checked for the anniversary stamp; the stamp seen from one figure"
+  "1.56.91: a scanned card is named by its picture first (about a second, no internet needed), its number read as the check"
  ],
  "bundle": {
-  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.90/resources.neu",
-  "size": 31314828,
-  "sha256": "61d6a641ce63ccecef8567feae930c5561ef6461f40164466d111c4641bf3911"
+  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.91/resources.neu",
+  "size": 31322724,
+  "sha256": "e957c113e73b1e91d2fb3750b8f1c6027756f24b386c02b9037865089fc7fba7"
  },
  "installer": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/downloads/GrailCrest-Setup.exe",
- "sig": "emia8D4GrNM0VsiQJAGxw1T2taL6t68KukWG8KjDSWsbT7EHcUhVGm6J39ZZo/zMzggB/pbnxKTpQQk7KizG1Q=="
+ "sig": "Me/YIkYCWLv30TSTPEOHIV1PtwWG8S3bE8wkTBkEteeTbFErPdyFZPEtngE7y1o2NFbCMV4HDOGfzURdcyQrpg=="
 }
