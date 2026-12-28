@@ -1,16 +1,16 @@
 {
  "app": "card-grader",
- "version": "1.56.92",
+ "version": "1.56.93",
  "date": "2026-12-28",
  "minShell": "6.10.0",
  "notes": [
-  "1.56.92: under the grade: prices by grade (PSA, Beckett, TAG), front with the back tucked behind, the spot that held the grade down"
+  "1.56.93: a saved card remembers centering lines set by hand"
  ],
  "bundle": {
-  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.92/resources.neu",
-  "size": 31346882,
-  "sha256": "ac2efe6dea0e1d960216eaddefc2d7071b426904b212776385dc5d436c7eb625"
+  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.93/resources.neu",
+  "size": 31350319,
+  "sha256": "13860450c72e2e9b6f483e4ae0490ff84c5e333713ff2fa2d273027fbc22eb77"
  },
  "installer": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/downloads/GrailCrest-Setup.exe",
- "sig": "JQosrAMmoQ1g9jKi1gdHuV0UYzTDas4K4z8XVXeTUo/pa7T9aYEyPNu/IrNgLBq1MSDqveYdWd0Vh6uJnz7ReQ=="
+ "sig": "WSChnarOkUQlGt0DtDhs+gi8CY1WAlUWw/MqHvbdm9jT+7CfmJUhfLOR8l3ZcYiO7hXFCMJVWVqKmpN81nMoSg=="
 }
