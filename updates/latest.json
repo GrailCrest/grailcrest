@@ -1,16 +1,16 @@
 {
  "app": "card-grader",
- "version": "1.56.89",
+ "version": "1.56.90",
  "date": "2026-12-28",
  "minShell": "6.10.0",
  "notes": [
-  "1.56.89: the app watches each scan and switches to Windows' scanning by itself when the scanner's driver doesn't answer"
+  "1.56.90: on PSA's 55/45 line in the headline of phone-graded cards; 'Original or reprint?' when a scan can't be checked for the anniversary stamp; the stamp seen from one figure"
  ],
  "bundle": {
-  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.89/resources.neu",
-  "size": 31308646,
-  "sha256": "087e8e3077ec30105e24e27144d0db57b39edec107c061765655899001839f6b"
+  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.90/resources.neu",
+  "size": 31314828,
+  "sha256": "61d6a641ce63ccecef8567feae930c5561ef6461f40164466d111c4641bf3911"
  },
  "installer": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/downloads/GrailCrest-Setup.exe",
- "sig": "gw7fq6au6Anm9zi0I7Yp185y5iaFS/BxuqZQVuHQWJ+D18qcoTd3ucyll57K9TuB1tbpE4U0XsWPsucaYlWlqg=="
+ "sig": "emia8D4GrNM0VsiQJAGxw1T2taL6t68KukWG8KjDSWsbT7EHcUhVGm6J39ZZo/zMzggB/pbnxKTpQQk7KizG1Q=="
 }
