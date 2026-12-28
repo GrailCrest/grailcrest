@@ -1,16 +1,16 @@
 {
  "app": "card-grader",
- "version": "1.56.91",
+ "version": "1.56.92",
  "date": "2026-12-28",
  "minShell": "6.10.0",
  "notes": [
-  "1.56.91: a scanned card is named by its picture first (about a second, no internet needed), its number read as the check"
+  "1.56.92: under the grade: prices by grade (PSA, Beckett, TAG), front with the back tucked behind, the spot that held the grade down"
  ],
  "bundle": {
-  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.91/resources.neu",
-  "size": 31322724,
-  "sha256": "e957c113e73b1e91d2fb3750b8f1c6027756f24b386c02b9037865089fc7fba7"
+  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.92/resources.neu",
+  "size": 31346882,
+  "sha256": "ac2efe6dea0e1d960216eaddefc2d7071b426904b212776385dc5d436c7eb625"
  },
  "installer": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/downloads/GrailCrest-Setup.exe",
- "sig": "Me/YIkYCWLv30TSTPEOHIV1PtwWG8S3bE8wkTBkEteeTbFErPdyFZPEtngE7y1o2NFbCMV4HDOGfzURdcyQrpg=="
+ "sig": "JQosrAMmoQ1g9jKi1gdHuV0UYzTDas4K4z8XVXeTUo/pa7T9aYEyPNu/IrNgLBq1MSDqveYdWd0Vh6uJnz7ReQ=="
 }
