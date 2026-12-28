@@ -1,16 +1,16 @@
 {
  "app": "card-grader",
- "version": "1.56.88",
+ "version": "1.56.89",
  "date": "2026-12-28",
  "minShell": "6.10.0",
  "notes": [
-  "1.56.88: the grading demo plays three cards; full screen checks itself"
+  "1.56.89: the app watches each scan and switches to Windows' scanning by itself when the scanner's driver doesn't answer"
  ],
  "bundle": {
-  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.88/resources.neu",
-  "size": 31303390,
-  "sha256": "9481131ebb30248c3a905f15b7c3164b31a51f1ca5bea3792ba19cc2c8eefd01"
+  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.89/resources.neu",
+  "size": 31308646,
+  "sha256": "087e8e3077ec30105e24e27144d0db57b39edec107c061765655899001839f6b"
  },
  "installer": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/downloads/GrailCrest-Setup.exe",
- "sig": "hOsNMQBQQIIv8Xb111RtzVik7cIOHYNFTwQs489xI/fWdbwYD85MehkdymkMl1O0Pj7tqBEzZixQ/04kya0Z+w=="
+ "sig": "gw7fq6au6Anm9zi0I7Yp185y5iaFS/BxuqZQVuHQWJ+D18qcoTd3ucyll57K9TuB1tbpE4U0XsWPsucaYlWlqg=="
 }
