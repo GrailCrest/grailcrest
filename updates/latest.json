@@ -1,16 +1,16 @@
 {
  "app": "card-grader",
- "version": "1.56.87",
- "date": "2026-12-27",
+ "version": "1.56.88",
+ "date": "2026-12-28",
  "minShell": "6.10.0",
  "notes": [
-  "1.56.87: a corner or edge you marked worn says so, not '0 mark, 0.00 mm'"
+  "1.56.88: the grading demo plays three cards; full screen checks itself"
  ],
  "bundle": {
-  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.87/resources.neu",
-  "size": 29826579,
-  "sha256": "e807968efbf25e5ab65162157b3607f7488e077a2c9851290c52e76aea1a538c"
+  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.88/resources.neu",
+  "size": 31303390,
+  "sha256": "9481131ebb30248c3a905f15b7c3164b31a51f1ca5bea3792ba19cc2c8eefd01"
  },
  "installer": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/downloads/GrailCrest-Setup.exe",
- "sig": "QOLGvJJTC6CMty3pE3idSRb8nzIkGhFEiuDWnQB/AN7AzCBB4IDF57tYvxarGq8Rhw91j8c9i/umvexx33yBiw=="
+ "sig": "hOsNMQBQQIIv8Xb111RtzVik7cIOHYNFTwQs489xI/fWdbwYD85MehkdymkMl1O0Pj7tqBEzZixQ/04kya0Z+w=="
 }
