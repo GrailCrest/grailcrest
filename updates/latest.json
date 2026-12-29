@@ -1,16 +1,16 @@
 {
  "app": "card-grader",
- "version": "1.56.97",
- "date": "2026-12-28",
+ "version": "1.56.98",
+ "date": "2026-12-29",
  "minShell": "6.10.0",
  "notes": [
-  "1.56.97: a thin silver frame with a black line (Sun & Moon TAG TEAM full arts) is measured on its line, not called borderless"
+  "1.56.98: when this computer stops saving, graded cards are kept in a spare copy and put back into History the next time GrailCrest starts"
  ],
  "bundle": {
-  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.97/resources.neu",
-  "size": 31357199,
-  "sha256": "393cd3684ad265dc9814dcd385801ff9376f056f92e05c594fe0aecdb5df1518"
+  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.98/resources.neu",
+  "size": 31360090,
+  "sha256": "def0b1e75558de2073f3f87cadbf961b5d4bfdd7e9656814cd4a9934067691b3"
  },
  "installer": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/downloads/GrailCrest-Setup.exe",
- "sig": "TMFigEZQhrln9wScncx7BlXRMgsi3KRwLQJrnMjoDRyoRhQvNvYXh+TWttVPORx/hup1j5B4bxVyYW3g7T5/Ww=="
+ "sig": "D2zhTMT+wg6JyGbtzo7xAgi+AszIWZ05vudpt6QSanAViOIjXoIF4pRzFaJeW4Ihmy+SvE5bMjT6oHAp3hqXug=="
 }
