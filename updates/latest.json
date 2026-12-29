@@ -1,16 +1,16 @@
 {
  "app": "card-grader",
- "version": "1.56.96",
+ "version": "1.56.97",
  "date": "2026-12-28",
  "minShell": "6.10.0",
  "notes": [
-  "1.56.96: the Classic Collection Lugia's wide borders compared with the design's difference taken off; a Lugia scanned on black is measured; when saving stops answering the app says so and closes cleanly"
+  "1.56.97: a thin silver frame with a black line (Sun & Moon TAG TEAM full arts) is measured on its line, not called borderless"
  ],
  "bundle": {
-  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.96/resources.neu",
-  "size": 31356551,
-  "sha256": "13dccec9021e6dd0d4261ff103fe55eb5dc709f815bc9eeed6e8322113eaa44e"
+  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.97/resources.neu",
+  "size": 31357199,
+  "sha256": "393cd3684ad265dc9814dcd385801ff9376f056f92e05c594fe0aecdb5df1518"
  },
  "installer": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/downloads/GrailCrest-Setup.exe",
- "sig": "rc4zrSXvPfcawFJvluq5p8rg+iFanO8YMzOJI2Pu8RvA5RqI2lo3PxhtTfPUQsSEutPkABYoaUpZ9wUtt2rh2A=="
+ "sig": "TMFigEZQhrln9wScncx7BlXRMgsi3KRwLQJrnMjoDRyoRhQvNvYXh+TWttVPORx/hup1j5B4bxVyYW3g7T5/Ww=="
 }
