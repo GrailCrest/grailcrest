@@ -1,16 +1,16 @@
 {
  "app": "card-grader",
- "version": "1.56.94",
+ "version": "1.56.95",
  "date": "2026-12-28",
  "minShell": "6.10.0",
  "notes": [
-  "1.56.94: a CGC price line under the grade; Beckett, CGC and TAG prices in the customer report; lines set by hand are said so"
+  "1.56.95: with the close-up showing, the held-at sentence keeps only what to do about it"
  ],
  "bundle": {
-  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.94/resources.neu",
-  "size": 31352482,
-  "sha256": "da7d7987de5ca162bc27b43f7271765bae620241a31f54662001365d4e0496d1"
+  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.95/resources.neu",
+  "size": 31353714,
+  "sha256": "21146c9756374d413b0cd0a7854d82a0581a15148e9567326adc466b0ee76f35"
  },
  "installer": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/downloads/GrailCrest-Setup.exe",
- "sig": "civaZArfZPhUiWoJDPaRHt9K7sLOKcTcotylTa4fwIjVtU/WGcl01fBLrsaCvqWeBWCxt3R7fSADjn5jfx0axw=="
+ "sig": "3dAxMU73miV54XOi2GokcyrTBYCijsKYIXFZ+RVlpuN+cW+KbjkdB4Xp7j6lwCfBcb/XemFYEf1ci/dWmiFcgg=="
 }
