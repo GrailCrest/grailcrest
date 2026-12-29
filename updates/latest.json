@@ -1,16 +1,16 @@
 {
  "app": "card-grader",
- "version": "1.56.93",
+ "version": "1.56.94",
  "date": "2026-12-28",
  "minShell": "6.10.0",
  "notes": [
-  "1.56.93: a saved card remembers centering lines set by hand"
+  "1.56.94: a CGC price line under the grade; Beckett, CGC and TAG prices in the customer report; lines set by hand are said so"
  ],
  "bundle": {
-  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.93/resources.neu",
-  "size": 31350319,
-  "sha256": "13860450c72e2e9b6f483e4ae0490ff84c5e333713ff2fa2d273027fbc22eb77"
+  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.94/resources.neu",
+  "size": 31352482,
+  "sha256": "da7d7987de5ca162bc27b43f7271765bae620241a31f54662001365d4e0496d1"
  },
  "installer": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/downloads/GrailCrest-Setup.exe",
- "sig": "WSChnarOkUQlGt0DtDhs+gi8CY1WAlUWw/MqHvbdm9jT+7CfmJUhfLOR8l3ZcYiO7hXFCMJVWVqKmpN81nMoSg=="
+ "sig": "civaZArfZPhUiWoJDPaRHt9K7sLOKcTcotylTa4fwIjVtU/WGcl01fBLrsaCvqWeBWCxt3R7fSADjn5jfx0axw=="
 }
