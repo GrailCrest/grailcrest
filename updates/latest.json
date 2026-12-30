@@ -1,16 +1,16 @@
 {
  "app": "card-grader",
- "version": "1.56.98",
+ "version": "1.56.99",
  "date": "2026-12-29",
  "minShell": "6.10.0",
  "notes": [
-  "1.56.98: when this computer stops saving, graded cards are kept in a spare copy and put back into History the next time GrailCrest starts"
+  "1.56.99: Pok\u00e9mon only, Help > Show-day check, Show-mode fix (a second customer's cards are kept), engine 1.61.25"
  ],
  "bundle": {
-  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.98/resources.neu",
-  "size": 31360090,
-  "sha256": "def0b1e75558de2073f3f87cadbf961b5d4bfdd7e9656814cd4a9934067691b3"
+  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.99/resources.neu",
+  "size": 31375181,
+  "sha256": "f07e4d6b03b418479f42f3fa135a2cb0867b79abb7cd8f1753af2d3380993635"
  },
  "installer": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/downloads/GrailCrest-Setup.exe",
- "sig": "D2zhTMT+wg6JyGbtzo7xAgi+AszIWZ05vudpt6QSanAViOIjXoIF4pRzFaJeW4Ihmy+SvE5bMjT6oHAp3hqXug=="
+ "sig": "kq7BLNXzdHr4lNz+MoUhyKFR7GUzGtW57Y5mTb9rKQWHoVFSoUCI+tEM+R/o3s5UHoAB3P7t7M8DKbv1nFMEgA=="
 }
