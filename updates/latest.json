@@ -1,16 +1,16 @@
 {
  "app": "card-grader",
- "version": "1.56.100",
+ "version": "1.56.101",
  "date": "2026-12-30",
  "minShell": "6.10.0",
  "notes": [
-  "1.56.100: the design table (a card's border type from its set: e-Reader strips, Trainer bars), engine 1.61.26"
+  "1.56.101: one grading path for scans (the app and its tests run the same code); a second scan of a Trainer or e-Reader card is measured like the first; a Trainer bar's printed edge isn't read as a mark; engine 1.61.27"
  ],
  "bundle": {
-  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.100/resources.neu",
-  "size": 31397693,
-  "sha256": "6c084be281f2878b37d45e6efe47c1a85a78530cdfb548eef0c5a57dd660bac4"
+  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.101/resources.neu",
+  "size": 31418608,
+  "sha256": "eb2999748910570fd53f4abadb5fd7975f1b5955c828a2afba9ecbca96f85e3b"
  },
  "installer": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/downloads/GrailCrest-Setup.exe",
- "sig": "fKDVeasxliKfhZm2xJBAMUPPE/pE7emLDgmBI7f1bCOjIvbbq9zYtWYMn5S/wdzqcSGIR9ycOoQXM6a8hajlVQ=="
+ "sig": "jW5BxtuuG7SGH+RaH31KtacFnkOPVoRnxPEb/YrzTJ89ksG5nsfq9x0oqU7idqoTFx3OX8dMDGQOVV2GMCpXaA=="
 }
