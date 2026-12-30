@@ -1,16 +1,16 @@
 {
  "app": "card-grader",
- "version": "1.56.99",
- "date": "2026-12-29",
+ "version": "1.56.100",
+ "date": "2026-12-30",
  "minShell": "6.10.0",
  "notes": [
-  "1.56.99: Pok\u00e9mon only, Help > Show-day check, Show-mode fix (a second customer's cards are kept), engine 1.61.25"
+  "1.56.100: the design table (a card's border type from its set: e-Reader strips, Trainer bars), engine 1.61.26"
  ],
  "bundle": {
-  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.99/resources.neu",
-  "size": 31375181,
-  "sha256": "f07e4d6b03b418479f42f3fa135a2cb0867b79abb7cd8f1753af2d3380993635"
+  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.100/resources.neu",
+  "size": 31397693,
+  "sha256": "6c084be281f2878b37d45e6efe47c1a85a78530cdfb548eef0c5a57dd660bac4"
  },
  "installer": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/downloads/GrailCrest-Setup.exe",
- "sig": "kq7BLNXzdHr4lNz+MoUhyKFR7GUzGtW57Y5mTb9rKQWHoVFSoUCI+tEM+R/o3s5UHoAB3P7t7M8DKbv1nFMEgA=="
+ "sig": "fKDVeasxliKfhZm2xJBAMUPPE/pE7emLDgmBI7f1bCOjIvbbq9zYtWYMn5S/wdzqcSGIR9ycOoQXM6a8hajlVQ=="
 }
