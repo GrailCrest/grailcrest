@@ -1,16 +1,16 @@
 {
  "app": "card-grader",
- "version": "1.56.101",
+ "version": "1.56.102",
  "date": "2026-12-30",
  "minShell": "6.10.0",
  "notes": [
-  "1.56.101: one grading path for scans (the app and its tests run the same code); a second scan of a Trainer or e-Reader card is measured like the first; a Trainer bar's printed edge isn't read as a mark; engine 1.61.27"
+  "TAG's centering limits in the Centering tab, the customer report and How grading works"
  ],
  "bundle": {
-  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.101/resources.neu",
-  "size": 31418608,
-  "sha256": "eb2999748910570fd53f4abadb5fd7975f1b5955c828a2afba9ecbca96f85e3b"
+  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.102/resources.neu",
+  "size": 31419548,
+  "sha256": "bab0485f6eeb679a82bd084a33de84fad63aae181670a7aed1975665c5498fa4"
  },
  "installer": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/downloads/GrailCrest-Setup.exe",
- "sig": "jW5BxtuuG7SGH+RaH31KtacFnkOPVoRnxPEb/YrzTJ89ksG5nsfq9x0oqU7idqoTFx3OX8dMDGQOVV2GMCpXaA=="
+ "sig": "GC+cnm172WpHZHefLHmzYEOErZH7Fdejxtivy4HLEyEooK8LrWniFeaUReTOwYBhLThmrmYWchKd6tHRtJL0KQ=="
 }
