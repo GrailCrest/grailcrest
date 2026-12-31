@@ -1,16 +1,16 @@
 {
  "app": "card-grader",
- "version": "1.56.104",
+ "version": "1.56.105",
  "date": "2026-12-31",
  "minShell": "6.10.0",
  "notes": [
-  "Scanning: if the scanner gets stuck, GrailCrest stops it and scans again by itself, sooner than before, and a scan starts the moment you press the button. Opening GrailCrest again right after closing it no longer says it is already open."
+  "Scanning no longer freezes the rest of GrailCrest: cards keep saving during a scan, and a scan that gets stuck is stopped and started again by itself."
  ],
  "bundle": {
-  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.104/resources.neu",
-  "size": 31426292,
-  "sha256": "29acb97ecb4cec402799946f9bd2ed9520118fa543a22cdc0096417e3314bc12"
+  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.105/resources.neu",
+  "size": 31427194,
+  "sha256": "3ac3490fa9bc07762ffe65102f22cee85cecb1a9a079322b350be17465c752b6"
  },
  "installer": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/downloads/GrailCrest-Setup.exe",
- "sig": "J5zXhH9eJxvbSYBCMQZk+tzijTy5pfVQsWFOPdtGk6Kb1chOdPMALZ1O9gFXaMdoa40kk3d6dLJDdp5AojtoeQ=="
+ "sig": "NeMFGU1pgc+xEQDVJSGtpm3rFdXjIzpgmhIm+sDjs4EyGW1X/3yzdhEOJdlymqP/Q9u3zUp2xbextc/9zzl31g=="
 }
