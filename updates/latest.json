@@ -1,16 +1,16 @@
 {
  "app": "card-grader",
- "version": "1.56.102",
+ "version": "1.56.103",
  "date": "2026-12-30",
  "minShell": "6.10.0",
  "notes": [
-  "TAG's centering limits in the Centering tab, the customer report and How grading works"
+  "Centering on foil-dot borders: the line no longer stops on a row of dots (a scanned Charizard's top read 3.12 mm for 3.49). The Surface lab shows the card alone, not the glass around it. A back scanned on white says to scan it on black. The free trial is counted once a day (no card data)."
  ],
  "bundle": {
-  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.102/resources.neu",
-  "size": 31419548,
-  "sha256": "bab0485f6eeb679a82bd084a33de84fad63aae181670a7aed1975665c5498fa4"
+  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.103/resources.neu",
+  "size": 31424628,
+  "sha256": "8e9ae0266a1b656f6dcbf5e7ceec0161555e2149c9df5ae8c38a809d3dcd03b7"
  },
  "installer": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/downloads/GrailCrest-Setup.exe",
- "sig": "GC+cnm172WpHZHefLHmzYEOErZH7Fdejxtivy4HLEyEooK8LrWniFeaUReTOwYBhLThmrmYWchKd6tHRtJL0KQ=="
+ "sig": "S2o423JcIfveJHJfifnEYJ3sTz1N6gB+keHr2zAKdzuRYUG/7jpPfLMhyau2nAOit4s/cYX7O6+EzWTAI/V8Mw=="
 }
