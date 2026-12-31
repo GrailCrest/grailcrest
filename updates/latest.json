@@ -1,16 +1,16 @@
 {
  "app": "card-grader",
- "version": "1.56.106",
+ "version": "1.56.107",
  "date": "2026-12-31",
  "minShell": "6.10.0",
  "notes": [
-  "Closing GrailCrest: one click on the X now closes it."
+  "1.56.107: scanned cards with a foil-dot border are measured as sure where the line is right; the Set up page and its bar are gone"
  ],
  "bundle": {
-  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.106/resources.neu",
-  "size": 31427922,
-  "sha256": "689c26df0be9975b3525492312caf6990bf4f851988edeb560b661f04b8203e7"
+  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.107/resources.neu",
+  "size": 31427037,
+  "sha256": "8e5212b557136a181b6ac7d5934bb14b9c86db822ae3fdcd458bc630866abde0"
  },
  "installer": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/downloads/GrailCrest-Setup.exe",
- "sig": "QF9TKgqYhMUK1gIAPu49Af1vkD5gPsw1Pi0WhsX9hS8pBimWoR7mOcTxLU4TDlm4nCG/eeL2F6LGrWGoVzlBFA=="
+ "sig": "oT+miG5c9luDMWPHgSIR7U0/ZrWmB/OZzAAyUqpNlTXT4GAJIwsko1NBh8RwYcJjYzwPeLlXGfDkkeCyeDuF3A=="
 }
