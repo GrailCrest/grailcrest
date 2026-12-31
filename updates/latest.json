@@ -1,16 +1,16 @@
 {
  "app": "card-grader",
- "version": "1.56.103",
- "date": "2026-12-30",
+ "version": "1.56.104",
+ "date": "2026-12-31",
  "minShell": "6.10.0",
  "notes": [
-  "Centering on foil-dot borders: the line no longer stops on a row of dots (a scanned Charizard's top read 3.12 mm for 3.49). The Surface lab shows the card alone, not the glass around it. A back scanned on white says to scan it on black. The free trial is counted once a day (no card data)."
+  "Scanning: if the scanner gets stuck, GrailCrest stops it and scans again by itself, sooner than before, and a scan starts the moment you press the button. Opening GrailCrest again right after closing it no longer says it is already open."
  ],
  "bundle": {
-  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.103/resources.neu",
-  "size": 31424628,
-  "sha256": "8e9ae0266a1b656f6dcbf5e7ceec0161555e2149c9df5ae8c38a809d3dcd03b7"
+  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.104/resources.neu",
+  "size": 31426292,
+  "sha256": "29acb97ecb4cec402799946f9bd2ed9520118fa543a22cdc0096417e3314bc12"
  },
  "installer": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/downloads/GrailCrest-Setup.exe",
- "sig": "S2o423JcIfveJHJfifnEYJ3sTz1N6gB+keHr2zAKdzuRYUG/7jpPfLMhyau2nAOit4s/cYX7O6+EzWTAI/V8Mw=="
+ "sig": "J5zXhH9eJxvbSYBCMQZk+tzijTy5pfVQsWFOPdtGk6Kb1chOdPMALZ1O9gFXaMdoa40kk3d6dLJDdp5AojtoeQ=="
 }
