@@ -1,16 +1,16 @@
 {
  "app": "card-grader",
- "version": "1.56.109",
+ "version": "1.56.110",
  "date": "2027-01-01",
  "minShell": "6.10.0",
  "notes": [
-  "1.56.109: tidier again. Grade a card and Settings lose what nobody needed (cards always save themselves, updates always install, the card's type is found by the app). New copies get three short welcome screens instead of the long tour. How close the estimates are now counts every grader (PSA, Beckett, CGC, TAG). Show mode: a problem report can include a customer's card (never their name or email). Estimates no longer shift from typed-in real grades, so every copy grades the same way."
+  "1.56.110: a fix for Scan front and Scan back. After a card was opened from a Grade as I scan or Grade a folder list, the next scan on Grade a card showed an error instead of the card. It loads now."
  ],
  "bundle": {
-  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.109/resources.neu",
-  "size": 31424007,
-  "sha256": "d0b4582884c3ac8f1d2185c8d9d0e9495823ef4ec0c63977a9e5e7b907595689"
+  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.110/resources.neu",
+  "size": 31424202,
+  "sha256": "36bfffbe363b5d33dd9b91cb66cf7c413a7929ffdae198a78ebb5380b7da3b8d"
  },
  "installer": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/downloads/GrailCrest-Setup.exe",
- "sig": "QT5hLFbfd/vUMPvAWGbb1VcA5JsHjCoQ72tl73FGQuINN8iNta/mwll0Jjf1KHRMyi3c4l7Msj6182F3PxCn/Q=="
+ "sig": "LR1EChNlCLrdQOis0cis7odYxY0xElI7tF2Q0SBXOMD0cJoIy+Dl097mCTNXavYyOIAkcruReNXEEqwY9P1Q6g=="
 }
