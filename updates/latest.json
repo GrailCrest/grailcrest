@@ -1,16 +1,16 @@
 {
  "app": "card-grader",
- "version": "1.56.107",
+ "version": "1.56.108",
  "date": "2026-12-31",
  "minShell": "6.10.0",
  "notes": [
-  "1.56.107: scanned cards with a foil-dot border are measured as sure where the line is right; the Set up page and its bar are gone"
+  "1.56.108: a tidier app. The Card checks tab is gone: what the checks find is now said at the top of a card's page. Also gone: Scanner calibration (the app works out your scanner's scale by itself), Check the surface from a photo, Your notes and changes, your own price key, and a few buttons nobody used. Plan a PSA submission is now Plan a grading submission."
  ],
  "bundle": {
-  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.107/resources.neu",
-  "size": 31427037,
-  "sha256": "8e5212b557136a181b6ac7d5934bb14b9c86db822ae3fdcd458bc630866abde0"
+  "url": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/updates/1.56.108/resources.neu",
+  "size": 31403777,
+  "sha256": "c114f6057a2b892de12db4ccfb40ee7442220ecc92b982d82ed3b97aafc294f4"
  },
  "installer": "https://raw.githubusercontent.com/GrailCrest/grailcrest/main/downloads/GrailCrest-Setup.exe",
- "sig": "oT+miG5c9luDMWPHgSIR7U0/ZrWmB/OZzAAyUqpNlTXT4GAJIwsko1NBh8RwYcJjYzwPeLlXGfDkkeCyeDuF3A=="
+ "sig": "43/fwvCQmyVE/6afoRM1oPGieqmVj2Hrd4NJJPf//uMdQNlN92Olan20INUqzbCxiPQdntd3Q/jn1kT7+eb7NA=="
 }
